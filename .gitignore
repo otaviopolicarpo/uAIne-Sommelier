@@ -1,0 +1,19 @@
+# Versões antigas e rascunhos locais
+_Old/
+_old/
+
+# Chaves e segredos
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Ambientes Python e cache
+.venv/
+venv*/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Editor
+.vscode/
