@@ -1,4 +1,5 @@
 import streamlit as st
+import gc
 import json
 import uuid
 from RAG import create_rag_chain
@@ -32,8 +33,21 @@ st.write("Pergunte sobre vinhos, harmonizações, ocasiões especiais e encontre
 # =========================================================
 # INIT
 # =========================================================
-if "chain" not in st.session_state:
-    st.session_state.chain = create_rag_chain()
+# A chain é criada uma única vez e compartilhada entre os visitantes: recriá-la a cada
+# visita refaz os embeddings do catálogo e gasta CPU (o Streamlit Cloud limita o app).
+# O histórico continua separado por visitante, pelo session_id passado em cada chamada.
+# A data do arquivo entra como parâmetro para o catálogo novo valer sem reiniciar o app.
+@st.cache_resource(max_entries=1, show_spinner="Preparando o catálogo... 🍇")
+def get_chain(data_do_catalogo):
+    nova_chain = create_rag_chain()
+    # O Streamlit roda uma coleta de lixo completa após cada interação. O freeze tira
+    # dela as bibliotecas já carregadas, que são fixas, e economiza CPU.
+    gc.collect()
+    gc.freeze()
+    return nova_chain
+
+
+chain = get_chain(os.path.getmtime("products_catalog.json"))
 
 if "chat_history" not in st.session_state:
     # Cada item = { role: "user"/"assistant", text: "...", html: "..." }
@@ -181,7 +195,7 @@ if user_input:
     hist_text = chat_history_to_text_for_model(st.session_state.chat_history)
 
     # INVOKE
-    response = st.session_state.chain.invoke(
+    response = chain.invoke(
         {
             "pergunta": user_input,
             "vinhos_ja_mostrados": list(st.session_state.vinhos_recomendados),
