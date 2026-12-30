@@ -1,0 +1,68 @@
+name: Atualiza catálogo
+
+on:
+  schedule:
+    - cron: "0 7 * * 1" # segunda-feira, 4h de Brasília
+  workflow_dispatch: # botão "Run workflow", para atualizar na hora
+    inputs:
+      publicar:
+        description: Publicar o catálogo no final
+        type: boolean
+        default: true
+  pull_request: # mudanças no scraper são testadas sem publicar nada
+    paths:
+      - "scraper/**"
+      - "tests/test_scraper.py"
+      - ".github/workflows/atualiza-catalogo.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: atualiza-catalogo-${{ github.ref }}
+
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install -r scraper/requirements.txt
+      - run: python -m unittest discover -s tests -p "test_scraper.py"
+      - run: python -u scraper/scrape_catalog.py
+      - uses: actions/upload-artifact@v7
+        with:
+          name: catalogo
+          path: products_catalog.json
+          retention-days: 14
+
+  # Separado da coleta para a chave de escrita nunca ficar junto das bibliotecas instaladas.
+  publicar:
+    needs: coletar
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.publicar))
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ssh-key: ${{ secrets.CATALOGO_DEPLOY_KEY }}
+      - uses: actions/download-artifact@v8
+        with:
+          name: catalogo
+      - name: Publicar, se o catálogo mudou
+        run: |
+          if git diff --quiet -- products_catalog.json; then
+            echo "Catálogo sem mudanças."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Atualiza o catálogo de vinhos" -- products_catalog.json
+          git push
