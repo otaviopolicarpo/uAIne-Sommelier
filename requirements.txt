@@ -1,6 +1,7 @@
 streamlit==1.39.0
-langchain==0.3.5
-langchain-core==0.3.63
-langchain-community==0.3.0
-langchain-openai==0.2.2
+langchain==0.3.30
+langchain-core==0.3.86
+langchain-community==0.3.27
+langchain-openai==0.3.35
+langsmith>=0.14.17,<1
 faiss-cpu==1.13.1
