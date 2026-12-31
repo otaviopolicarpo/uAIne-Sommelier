@@ -180,8 +180,12 @@ if user_input and not no_limite:
         st.markdown(user_input)
 
     with st.chat_message("assistant"):
+        # O spinner e a resposta ocupam o mesmo espaço. Se a resposta ficasse abaixo do
+        # spinner, ela mudaria de posição ao virar histórico e o Streamlit mostraria a
+        # cópia antiga, esmaecida, durante a pergunta seguinte.
+        espaco = st.empty()
         try:
-            with st.spinner("Analisando catálogo Vila Vinho... 🍇"):
+            with espaco, st.spinner("Analisando catálogo Vila Vinho... 🍇"):
                 resposta = chain.invoke(
                     {
                         "pergunta": user_input,
@@ -192,10 +196,10 @@ if user_input and not no_limite:
             dados = ler_resposta(resposta.content)
         except Exception:
             logging.exception("falha ao responder")
-            st.error("Não consegui responder agora. Tente de novo em instantes.")
+            espaco.error("Não consegui responder agora. Tente de novo em instantes.")
         else:
             cartoes = render_response_html(dados)
-            st.markdown(cartoes, unsafe_allow_html=True)
+            espaco.markdown(cartoes, unsafe_allow_html=True)
             st.session_state.chat_history.append(
                 {"role": "assistant", "content": resumo_para_modelo(dados), "html": cartoes}
             )

@@ -141,6 +141,17 @@ class TesteApp(unittest.TestCase):
         self.assertEqual([m["role"] for m in entrada["chat_history"]], ["user", "assistant"])
         self.assertIn("Recomendei: Malbec (R$ 51,70)", entrada["chat_history"][1]["content"])
 
+    def test_resposta_nao_muda_de_posicao_ao_virar_historico(self):
+        # Se mudar, o navegador mostra a resposta duplicada durante a pergunta seguinte.
+        def posicoes():
+            return [i for i, e in self.app.chat_message[1].children.items() if e.type == "markdown"]
+
+        self.perguntar("um tinto")
+        ao_responder = posicoes()
+        self.perguntar("mais barato")
+        self.assertEqual(ao_responder, [0])
+        self.assertEqual(posicoes(), ao_responder)
+
     def test_falha_da_openai_vira_aviso_amigavel(self):
         self.chain.resposta = RuntimeError("insufficient_quota")
         with self.assertLogs(level="ERROR"):
