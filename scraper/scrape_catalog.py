@@ -20,6 +20,8 @@ from urllib.parse import urlparse
 import requests
 from bs4 import BeautifulSoup
 
+import fichas
+
 SITE = "https://www.vilavinhos.com.br"
 SITEMAP = f"{SITE}/sitemap.xml"
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; catalog-sync/1.0)"}
@@ -183,13 +185,13 @@ def coletar(cliente):
     return produtos
 
 
-def contar_anterior(caminho):
-    """Quantidade de produtos diferentes no catálogo atual."""
+def ler_anterior(caminho):
+    """Produtos do catálogo atual, ou lista vazia se não der para ler."""
     try:
         with open(caminho, encoding="utf-8") as f:
-            return len({item["source"] for item in json.load(f)})
+            return list({item["source"]: item for item in json.load(f)}.values())
     except (OSError, ValueError, TypeError, KeyError):
-        return 0
+        return []
 
 
 def validar(produtos, anterior):
@@ -238,13 +240,15 @@ def main(argumentos=None):
         print(f"ERRO: {e}. O catálogo atual foi mantido.", file=sys.stderr)
         return 1
 
-    problemas = validar(produtos, contar_anterior(saida))
+    anteriores = ler_anterior(saida)
+    problemas = validar(produtos, len(anteriores))
     if problemas:
         print("ERRO: catálogo reprovado, o atual foi mantido.", file=sys.stderr)
         for problema in problemas:
             print(f"  - {problema}", file=sys.stderr)
         return 1
 
+    fichas.completar(produtos, anteriores, os.environ.get("OPENAI_API_KEY"))
     gravar(produtos, saida)
     print(f"{len(produtos)} produtos salvos em {saida}")
     return 0

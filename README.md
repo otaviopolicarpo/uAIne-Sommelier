@@ -1,7 +1,16 @@
 # uAIne
 
 Sommelier virtual da Vila Vinhos: app em Streamlit que recomenda vinhos do catálogo da loja
-(busca com FAISS e embeddings da OpenAI, respostas com `gpt-4o-mini`).
+(FAISS e embeddings da OpenAI, com `gpt-4o-mini`).
+
+## Como a busca funciona
+
+1. **A IA interpreta** a pergunta: país, cor, uva, preço, ordem ("de primeira", "mais barato").
+2. **O código filtra** pelas fichas do catálogo e ordena com a busca vetorial, a harmonização e o preço.
+3. **A IA escolhe** até 3 entre no máximo 8 vinhos e explica. Nome, preço e link vêm do catálogo.
+
+Só vira filtro o que o cliente disse; o que a IA deduz ("calor" pede branco) apenas muda a ordem.
+O tamanho do prompt não cresce com o catálogo.
 
 ## Rodar no seu computador
 
@@ -20,6 +29,14 @@ OPENAI_API_KEY = "..."
 ## Catálogo
 
 O arquivo `products_catalog.json` é atualizado **toda segunda, às 4h**, pelo GitHub Actions.
+
+Cada vinho tem uma **ficha** (país, cor, tipo, uvas, doçura, corpo, harmonizações), preenchida pelo
+`gpt-4o-mini` a partir do nome e da descrição. Só vinhos novos ou com texto alterado passam pela IA.
+As linhas `CONFERIR` no log da coleta mostram fichas incompletas ou que contradizem o nome.
+Para isso, crie o secret `OPENAI_API_KEY_CATALOGO` em *Settings* > *Secrets and variables* > *Actions*,
+de preferência com uma chave separada e limite de gasto. Sem ele, a coleta funciona e os vinhos
+novos ficam sem ficha.
+
 Se algo der errado, o catálogo anterior continua no ar e o GitHub avisa por e-mail.
 
 - **Atualizar na hora** (após mudar preços): aba *Actions* > *Atualiza catálogo* > *Run workflow*.
@@ -45,5 +62,7 @@ repositório.
 python -m unittest discover -s tests
 ```
 
-Rodam sem internet e sem chave. Instale antes os dois arquivos:
+Rodam sem internet e sem chave. Para avaliar as respostas com a OpenAI de verdade (centavos, cerca
+de 1 minuto): `python tests/avaliar_busca.py`. Achou uma resposta ruim? Acrescente a conversa lá.
+ Instale antes os dois arquivos:
 `pip install -r requirements.txt -r scraper/requirements.txt`.

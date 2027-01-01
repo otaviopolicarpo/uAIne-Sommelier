@@ -35,6 +35,9 @@ jobs:
       - run: pip install -r scraper/requirements.txt
       - run: python -m unittest discover -s tests -p "test_scraper.py"
       - run: python -u scraper/scrape_catalog.py
+        env:
+          # Preenche a ficha dos vinhos novos. Em PR fica vazia, e a coleta roda sem IA.
+          OPENAI_API_KEY: ${{ github.event_name != 'pull_request' && secrets.OPENAI_API_KEY_CATALOGO || '' }}
       - uses: actions/upload-artifact@v7
         with:
           name: catalogo

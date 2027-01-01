@@ -6,7 +6,17 @@
         "estoque": 10,
         "disponivel": true,
         "is_combo": true,
-        "page_content": "Nome: Combo de Natal Europa - França, Itália e portugal\nProcurando o presente perfeito para o Natal? Aproveite a oferta do Combo Europa: Les Ormes de Vaugely (Branco), Dal Maso Cabernet (Tinto) e Alma de Lisboa (Rosé). Três países em um kit sofisticado para presentear ou celebrar!\nPreço: R$199.97\nEstoque atual: 10"
+        "page_content": "Nome: Combo de Natal Europa - França, Itália e portugal\nProcurando o presente perfeito para o Natal? Aproveite a oferta do Combo Europa: Les Ormes de Vaugely (Branco), Dal Maso Cabernet (Tinto) e Alma de Lisboa (Rosé). Três países em um kit sofisticado para presentear ou celebrar!\nPreço: R$199.97\nEstoque atual: 10",
+        "ficha": {
+            "pais": null,
+            "cor": null,
+            "tipo": null,
+            "uvas": [],
+            "docura": null,
+            "corpo": null,
+            "harmonizacoes": []
+        },
+        "ficha_hash": "80b7a687ef3f31d6"
     },
     {
         "source": "https://www.vilavinhos.com.br/espumante-mayos-brut-branco-brasileiro-187ml",
@@ -15,7 +25,21 @@
         "estoque": 17,
         "disponivel": true,
         "is_combo": false,
-        "page_content": "Nome: Espumante Mayos Brut Branco Brasileiro 187ml\nEspumante Mayos Brut Branco Brasileiro 187ml\nO Espumante Mayos Brut Branco Brasileiro 187ml é a expressão perfeita do frescor e da elegância dos espumantes nacionais em uma versão prática e individual. Produzido na Serra Gaúcha, principal região vitivinícola do Brasil, este rótulo da marca Mayos combina tradição e modernidade, oferecendo qualidade em tamanho ideal para brindar em qualquer momento.\nApresenta coloração amarelo-palha com reflexos dourados e borbulhas finas e persistentes, que formam uma espuma delicada e cremosa. No nariz, revela aromas de frutas cítricas, maçã verde e flores brancas, com sutis notas de pão fresco que ressaltam seu perfil jovem e equilibrado.\nEm boca, o Mayos Brut Branco mostra-se fresco, leve e harmonioso, com acidez equilibrada e final limpo. Seu perlage elegante proporciona uma sensação cremosa e vibrante que agrada a todos os paladares.\nIdeal para recepções, eventos, brindes rápidos ou celebrações individuais, é também excelente para acompanhar entradas, frutos do mar e queijos leves. Compacto e sofisticado, o Mayos Brut Branco 187ml é a escolha certa para quem deseja praticidade sem abrir mão do sabor e da qualidade.\nPreço: R$22.90\nEstoque atual: 17"
+        "page_content": "Nome: Espumante Mayos Brut Branco Brasileiro 187ml\nEspumante Mayos Brut Branco Brasileiro 187ml\nO Espumante Mayos Brut Branco Brasileiro 187ml é a expressão perfeita do frescor e da elegância dos espumantes nacionais em uma versão prática e individual. Produzido na Serra Gaúcha, principal região vitivinícola do Brasil, este rótulo da marca Mayos combina tradição e modernidade, oferecendo qualidade em tamanho ideal para brindar em qualquer momento.\nApresenta coloração amarelo-palha com reflexos dourados e borbulhas finas e persistentes, que formam uma espuma delicada e cremosa. No nariz, revela aromas de frutas cítricas, maçã verde e flores brancas, com sutis notas de pão fresco que ressaltam seu perfil jovem e equilibrado.\nEm boca, o Mayos Brut Branco mostra-se fresco, leve e harmonioso, com acidez equilibrada e final limpo. Seu perlage elegante proporciona uma sensação cremosa e vibrante que agrada a todos os paladares.\nIdeal para recepções, eventos, brindes rápidos ou celebrações individuais, é também excelente para acompanhar entradas, frutos do mar e queijos leves. Compacto e sofisticado, o Mayos Brut Branco 187ml é a escolha certa para quem deseja praticidade sem abrir mão do sabor e da qualidade.\nPreço: R$22.90\nEstoque atual: 17",
+        "ficha": {
+            "pais": "Brasil",
+            "cor": "branco",
+            "tipo": "espumante",
+            "uvas": [],
+            "docura": "seco",
+            "corpo": "leve",
+            "harmonizacoes": [
+                "entradas e petiscos",
+                "frutos do mar",
+                "queijos"
+            ]
+        },
+        "ficha_hash": "9ab395d58630f022"
     },
     {
         "source": "https://www.vilavinhos.com.br/espumante-mayos-brut-rose-brasileiro-187ml",
@@ -24,7 +48,22 @@
         "estoque": 21,
         "disponivel": true,
         "is_combo": false,
-        "page_content": "Nome: Espumante Mayos Brut Rosé Brasileiro 187ml\nEspumante Mayos Brut Rosé Brasileiro 187ml\nO Espumante Mayos Brut Rosé Brasileiro 187ml é uma versão delicada, elegante e prática para quem deseja celebrar com estilo em qualquer momento. Produzido na Serra Gaúcha, o coração da vitivinicultura brasileira, esse espumante rosé da marca Mayos expressa frescor e sofisticação em cada borbulha.\nApresenta coloração rosé clara com reflexos salmão e perlage fina e persistente, que forma uma espuma cremosa e delicada. No olfato, revela aromas intensos de frutas vermelhas frescas, como morango e framboesa, aliados a notas florais sutis que reforçam seu perfil jovem e vibrante.\nEm boca, o Mayos Brut Rosé mostra-se leve, equilibrado e refrescante, com acidez harmoniosa e textura cremosa. O final é limpo e agradável, destacando sua vivacidade e equilíbrio.\nIdeal para brindes individuais, eventos, comemorações e harmonizações com entradas leves, saladas, queijos suaves e sobremesas à base de frutas vermelhas, o Espumante Mayos Brut Rosé é a combinação perfeita entre praticidade e requinte.\nPreço: R$22.90\nEstoque atual: 21"
+        "page_content": "Nome: Espumante Mayos Brut Rosé Brasileiro 187ml\nEspumante Mayos Brut Rosé Brasileiro 187ml\nO Espumante Mayos Brut Rosé Brasileiro 187ml é uma versão delicada, elegante e prática para quem deseja celebrar com estilo em qualquer momento. Produzido na Serra Gaúcha, o coração da vitivinicultura brasileira, esse espumante rosé da marca Mayos expressa frescor e sofisticação em cada borbulha.\nApresenta coloração rosé clara com reflexos salmão e perlage fina e persistente, que forma uma espuma cremosa e delicada. No olfato, revela aromas intensos de frutas vermelhas frescas, como morango e framboesa, aliados a notas florais sutis que reforçam seu perfil jovem e vibrante.\nEm boca, o Mayos Brut Rosé mostra-se leve, equilibrado e refrescante, com acidez harmoniosa e textura cremosa. O final é limpo e agradável, destacando sua vivacidade e equilíbrio.\nIdeal para brindes individuais, eventos, comemorações e harmonizações com entradas leves, saladas, queijos suaves e sobremesas à base de frutas vermelhas, o Espumante Mayos Brut Rosé é a combinação perfeita entre praticidade e requinte.\nPreço: R$22.90\nEstoque atual: 21",
+        "ficha": {
+            "pais": "Brasil",
+            "cor": "rosé",
+            "tipo": "espumante",
+            "uvas": [],
+            "docura": null,
+            "corpo": "leve",
+            "harmonizacoes": [
+                "entradas e petiscos",
+                "saladas",
+                "queijos",
+                "sobremesas"
+            ]
+        },
+        "ficha_hash": "4e6328818910b04c"
     },
     {
         "source": "https://www.vilavinhos.com.br/jl5dh3z69-espumante-monte-paschoal-brut-branco-brasileiro-750ml",
@@ -33,7 +72,23 @@
         "estoque": 6,
         "disponivel": true,
         "is_combo": false,
-        "page_content": "Nome: Espumante Monte Paschoal Brut Rosé Brasileiro 750ml\nEspumante Monte Paschoal Brut Rosé Brasileiro 750ml\nO Espumante Monte Paschoal Brut Rosé Brasileiro 750ml é uma expressão elegante e vibrante da tradição espumatista da Serra Gaúcha, região símbolo da vitivinicultura brasileira. Produzido pela Vinícola Basso, este espumante destaca-se pela harmonia entre frescor, estrutura e delicadeza.\nApresenta coloração rosé clara com reflexos salmão e borbulhas finas e persistentes, que formam uma espuma cremosa e duradoura. No olfato, revela aromas delicados de frutas vermelhas frescas, como morango e framboesa, combinadas a notas florais e um leve toque de pão tostado.\nNa boca, mostra-se fresco, equilibrado e cremoso, com acidez viva e textura envolvente. Seu final é elegante e persistente, destacando o refinamento do método Charmat utilizado em sua elaboração.\nPerfeito para acompanhar canapés, queijos leves, salmão, camarões e sobremesas à base de frutas vermelhas, o Espumante Monte Paschoal Brut Rosé é ideal para celebrar momentos especiais com sofisticação e leveza.\nPreço: R$46.10\nEstoque atual: 6"
+        "page_content": "Nome: Espumante Monte Paschoal Brut Rosé Brasileiro 750ml\nEspumante Monte Paschoal Brut Rosé Brasileiro 750ml\nO Espumante Monte Paschoal Brut Rosé Brasileiro 750ml é uma expressão elegante e vibrante da tradição espumatista da Serra Gaúcha, região símbolo da vitivinicultura brasileira. Produzido pela Vinícola Basso, este espumante destaca-se pela harmonia entre frescor, estrutura e delicadeza.\nApresenta coloração rosé clara com reflexos salmão e borbulhas finas e persistentes, que formam uma espuma cremosa e duradoura. No olfato, revela aromas delicados de frutas vermelhas frescas, como morango e framboesa, combinadas a notas florais e um leve toque de pão tostado.\nNa boca, mostra-se fresco, equilibrado e cremoso, com acidez viva e textura envolvente. Seu final é elegante e persistente, destacando o refinamento do método Charmat utilizado em sua elaboração.\nPerfeito para acompanhar canapés, queijos leves, salmão, camarões e sobremesas à base de frutas vermelhas, o Espumante Monte Paschoal Brut Rosé é ideal para celebrar momentos especiais com sofisticação e leveza.\nPreço: R$46.10\nEstoque atual: 6",
+        "ficha": {
+            "pais": "Brasil",
+            "cor": "rosé",
+            "tipo": "espumante",
+            "uvas": [],
+            "docura": null,
+            "corpo": null,
+            "harmonizacoes": [
+                "entradas e petiscos",
+                "queijos",
+                "peixes",
+                "frutos do mar",
+                "sobremesas"
+            ]
+        },
+        "ficha_hash": "cbe4c93721af9c39"
     },
     {
         "source": "https://www.vilavinhos.com.br/vinho-alma-de-lisboa-branco-regional-portugues-750ml",
@@ -42,7 +97,27 @@
         "estoque": 50,
         "disponivel": true,
         "is_combo": false,
-        "page_content": "Nome: Vinho Alma de Lisboa Branco Regional Português 750ml\nVinho Alma de Lisboa Branco Regional Português 750ml\nO Vinho Alma de Lisboa Branco Regional Português 750ml é um vinho leve, fresco e aromático, produzido na renomada região de Lisboa, em Portugal. Elaborado a partir de castas tradicionais portuguesas como Fernão Pires, Arinto e Vital, este rótulo expressa toda a vivacidade e o equilíbrio dos vinhos brancos lusitanos.\nApresenta coloração amarelo-palha com reflexos esverdeados e aromas intensos de frutas cítricas e tropicais, como limão, maçã verde e abacaxi, acompanhadas de delicadas notas florais.\nEm boca, o Alma de Lisboa Branco revela-se leve, refrescante e equilibrado, com acidez agradável e final limpo e persistente. Sua combinação de frescor e suavidade faz dele uma excelente escolha para o dia a dia.\nPerfeito para harmonizar com peixes, mariscos, saladas, massas leves e queijos frescos, é um vinho versátil e fácil de gostar, ideal para momentos descontraídos e refeições leves.\nPreço: R$55.90\nEstoque atual: 50"
+        "page_content": "Nome: Vinho Alma de Lisboa Branco Regional Português 750ml\nVinho Alma de Lisboa Branco Regional Português 750ml\nO Vinho Alma de Lisboa Branco Regional Português 750ml é um vinho leve, fresco e aromático, produzido na renomada região de Lisboa, em Portugal. Elaborado a partir de castas tradicionais portuguesas como Fernão Pires, Arinto e Vital, este rótulo expressa toda a vivacidade e o equilíbrio dos vinhos brancos lusitanos.\nApresenta coloração amarelo-palha com reflexos esverdeados e aromas intensos de frutas cítricas e tropicais, como limão, maçã verde e abacaxi, acompanhadas de delicadas notas florais.\nEm boca, o Alma de Lisboa Branco revela-se leve, refrescante e equilibrado, com acidez agradável e final limpo e persistente. Sua combinação de frescor e suavidade faz dele uma excelente escolha para o dia a dia.\nPerfeito para harmonizar com peixes, mariscos, saladas, massas leves e queijos frescos, é um vinho versátil e fácil de gostar, ideal para momentos descontraídos e refeições leves.\nPreço: R$55.90\nEstoque atual: 50",
+        "ficha": {
+            "pais": "Portugal",
+            "cor": "branco",
+            "tipo": "vinho",
+            "uvas": [
+                "Fernão Pires",
+                "Arinto",
+                "Vital"
+            ],
+            "docura": null,
+            "corpo": "leve",
+            "harmonizacoes": [
+                "peixes",
+                "frutos do mar",
+                "saladas",
+                "massas",
+                "queijos"
+            ]
+        },
+        "ficha_hash": "81748f5a86db4c23"
     },
     {
         "source": "https://www.vilavinhos.com.br/vinho-alma-de-lisboa-rose-regional-portugues-750ml",
@@ -51,7 +126,27 @@
         "estoque": 21,
         "disponivel": true,
         "is_combo": false,
-        "page_content": "Nome: Vinho Alma de Lisboa Rosé Regional Português 750m\nVinho Alma de Lisboa Rosé Regional Português 750m\nO Vinho Alma de Lisboa Rosé Regional Português 750ml é um rosé fresco, delicado e elegante, produzido na região de Lisboa, uma das áreas mais promissoras da vitivinicultura portuguesa. Elaborado a partir de castas típicas como Aragonez, Castelão e Syrah, este vinho combina leveza e equilíbrio em uma perfeita harmonia entre fruta e frescor.\nApresenta cor rosada pálida com reflexos salmão, visualmente encantadora. No olfato, revela aromas intensos de frutas vermelhas frescas, como morango e framboesa, acompanhadas de notas florais e nuances cítricas que reforçam seu caráter jovial.\nEm boca, o Alma de Lisboa Rosé é leve, refrescante e bem equilibrado, com acidez viva e final agradável e persistente. Seu perfil moderno e versátil o torna ideal para os dias quentes e momentos de descontração.\nPerfeito para acompanhar saladas, frutos do mar, peixes grelhados, massas leves e aperitivos, é um rosé versátil e encantador — uma excelente opção para quem busca vinhos frescos e aromáticos de Portugal.\nPreço: R$55.90\nEstoque atual: 21"
+        "page_content": "Nome: Vinho Alma de Lisboa Rosé Regional Português 750m\nVinho Alma de Lisboa Rosé Regional Português 750m\nO Vinho Alma de Lisboa Rosé Regional Português 750ml é um rosé fresco, delicado e elegante, produzido na região de Lisboa, uma das áreas mais promissoras da vitivinicultura portuguesa. Elaborado a partir de castas típicas como Aragonez, Castelão e Syrah, este vinho combina leveza e equilíbrio em uma perfeita harmonia entre fruta e frescor.\nApresenta cor rosada pálida com reflexos salmão, visualmente encantadora. No olfato, revela aromas intensos de frutas vermelhas frescas, como morango e framboesa, acompanhadas de notas florais e nuances cítricas que reforçam seu caráter jovial.\nEm boca, o Alma de Lisboa Rosé é leve, refrescante e bem equilibrado, com acidez viva e final agradável e persistente. Seu perfil moderno e versátil o torna ideal para os dias quentes e momentos de descontração.\nPerfeito para acompanhar saladas, frutos do mar, peixes grelhados, massas leves e aperitivos, é um rosé versátil e encantador — uma excelente opção para quem busca vinhos frescos e aromáticos de Portugal.\nPreço: R$55.90\nEstoque atual: 21",
+        "ficha": {
+            "pais": "Portugal",
+            "cor": "rosé",
+            "tipo": "vinho",
+            "uvas": [
+                "Aragonez",
+                "Castelão",
+                "Syrah"
+            ],
+            "docura": null,
+            "corpo": "leve",
+            "harmonizacoes": [
+                "saladas",
+                "frutos do mar",
+                "peixes",
+                "massas",
+                "entradas e petiscos"
+            ]
+        },
+        "ficha_hash": "652b36767a1a5622"
     },
     {
         "source": "https://www.vilavinhos.com.br/vinho-alma-de-lisboa-tinto-regional-portugues-750ml",
@@ -60,7 +155,26 @@
         "estoque": 55,
         "disponivel": true,
         "is_combo": false,
-        "page_content": "Nome: Vinho Alma de Lisboa Tinto Regional Português 750ml\nVinho Alma de Lisboa Tinto Regional Português 750ml\nO Vinho Alma de Lisboa Tinto Regional Português 750ml é uma autêntica expressão da tradição vitivinícola de Portugal. Produzido na região de Lisboa, este tinto revela a harmonia entre castas típicas portuguesas, como Aragonez, Castelão e Syrah, resultando em um vinho equilibrado, elegante e cheio de personalidade.\nApresenta cor rubi intensa e aromas marcantes de frutas vermelhas maduras, como cereja e amora, combinadas a delicadas notas de especiarias e leve toque de baunilha, conferido pelo estágio em madeira.\nEm boca, o Alma de Lisboa Tinto mostra-se encorpado, macio e bem estruturado, com taninos redondos e acidez equilibrada. O final é longo e persistente, destacando seu caráter típico dos vinhos regionais de Lisboa.\nExcelente para acompanhar massas com molhos encorpados, carnes vermelhas grelhadas, queijos curados e pratos da culinária portuguesa, é um vinho versátil e sofisticado, perfeito para o dia a dia ou ocasiões especiais.\nPreço: R$55.90\nEstoque atual: 55"
+        "page_content": "Nome: Vinho Alma de Lisboa Tinto Regional Português 750ml\nVinho Alma de Lisboa Tinto Regional Português 750ml\nO Vinho Alma de Lisboa Tinto Regional Português 750ml é uma autêntica expressão da tradição vitivinícola de Portugal. Produzido na região de Lisboa, este tinto revela a harmonia entre castas típicas portuguesas, como Aragonez, Castelão e Syrah, resultando em um vinho equilibrado, elegante e cheio de personalidade.\nApresenta cor rubi intensa e aromas marcantes de frutas vermelhas maduras, como cereja e amora, combinadas a delicadas notas de especiarias e leve toque de baunilha, conferido pelo estágio em madeira.\nEm boca, o Alma de Lisboa Tinto mostra-se encorpado, macio e bem estruturado, com taninos redondos e acidez equilibrada. O final é longo e persistente, destacando seu caráter típico dos vinhos regionais de Lisboa.\nExcelente para acompanhar massas com molhos encorpados, carnes vermelhas grelhadas, queijos curados e pratos da culinária portuguesa, é um vinho versátil e sofisticado, perfeito para o dia a dia ou ocasiões especiais.\nPreço: R$55.90\nEstoque atual: 55",
+        "ficha": {
+            "pais": "Portugal",
+            "cor": "tinto",
+            "tipo": "vinho",
+            "uvas": [
+                "Aragonez",
+                "Castelão",
+                "Syrah"
+            ],
+            "docura": null,
+            "corpo": "encorpado",
+            "harmonizacoes": [
+                "massas",
+                "carnes vermelhas",
+                "queijos",
+                "comida asiática"
+            ]
+        },
+        "ficha_hash": "3225fcaa1c4f6d95"
     },
     {
         "source": "https://www.vilavinhos.com.br/vinho-believer-branco-argentino-750ml",
@@ -69,7 +183,22 @@
         "estoque": 16,
         "disponivel": true,
         "is_combo": false,
-        "page_content": "Nome: Vinho Believer Branco Argentino 750ml\nBeliever Branco Argentino\nO Believer Branco Argentino é um vinho que se destaca por sua cor amarelo acetinado, elegante e luminosa. Cada taça deste vinho reflete a qualidade e o cuidado na vinificação, prometendo uma experiência fresca e cativante.\nNo olfato, o Believer Branco Argentino encanta com sua intensidade aromática, trazendo à tona notas suaves e refrescantes de maçã verde, pêra, lima e pêssego, harmonizadas com um toque sutil de ervas frescas.\nNa boca, este vinho se revela seco e extremamente bem equilibrado, proporcionando uma sensação suave e agradável ao paladar. Seu final é persistente, deixando uma impressão duradoura e satisfatória.\nPerfeito para acompanhar pratos de peixe grelhado, mariscos, pratos de frango e até mesmo a cozinha asiática ligeiramente apimentada, o Believer Branco Argentino é uma escolha versátil e sofisticada, ideal para diversas ocasiões gastronômicas.\nPreço: R$41.90\nEstoque atual: 16"
+        "page_content": "Nome: Vinho Believer Branco Argentino 750ml\nBeliever Branco Argentino\nO Believer Branco Argentino é um vinho que se destaca por sua cor amarelo acetinado, elegante e luminosa. Cada taça deste vinho reflete a qualidade e o cuidado na vinificação, prometendo uma experiência fresca e cativante.\nNo olfato, o Believer Branco Argentino encanta com sua intensidade aromática, trazendo à tona notas suaves e refrescantes de maçã verde, pêra, lima e pêssego, harmonizadas com um toque sutil de ervas frescas.\nNa boca, este vinho se revela seco e extremamente bem equilibrado, proporcionando uma sensação suave e agradável ao paladar. Seu final é persistente, deixando uma impressão duradoura e satisfatória.\nPerfeito para acompanhar pratos de peixe grelhado, mariscos, pratos de frango e até mesmo a cozinha asiática ligeiramente apimentada, o Believer Branco Argentino é uma escolha versátil e sofisticada, ideal para diversas ocasiões gastronômicas.\nPreço: R$41.90\nEstoque atual: 16",
+        "ficha": {
+            "pais": "Argentina",
+            "cor": "branco",
+            "tipo": "vinho",
+            "uvas": [],
+            "docura": "seco",
+            "corpo": "médio",
+            "harmonizacoes": [
+                "peixes",
+                "frutos do mar",
+                "aves",
+                "comida asiática"
+            ]
+        },
+        "ficha_hash": "dd235834ad9742f7"
     },
     {
         "source": "https://www.vilavinhos.com.br/vinho-branco-frances-seco-les-ormes-de-valgely-grande-reserve-muscat-sauvignon-blanc-750ml",
@@ -78,7 +207,20 @@
         "estoque": 17,
         "disponivel": true,
         "is_combo": false,
-        "page_content": "Nome: Vinho Branco Francês Seco Les Ormes De Valgely Grande Réserve Muscat Sauvignon Blanc 750ml\nVinho Branco Seco Les Ormes Grande Réserve Frances Muscat Sauvignon Blanc 750ml\nOnde o frescor encontra a eternidade. Les Ormes de Vaugely Muscat Sauvignon é a celebração do verão francês em sua forma mais pura. Este Grande Réserve branco une a exuberância frutada da Muscat com a vivacidade cristalina da Sauvignon Blanc.\nCom um leve e delicado dulçor que dança no paladar, ele é um convite ao prazer imediato. Uma experiência sensorial tão equilibrada que encanta desde o paladar iniciante, em busca de leveza, até o conhecedor mais exigente, que valoriza a complexidade de um terroir privilegiado. Sirva gelado, viva intensamente. O luxo agora tem o sabor da brisa matinal\nPreço: R$94.40\nEstoque atual: 17"
+        "page_content": "Nome: Vinho Branco Francês Seco Les Ormes De Valgely Grande Réserve Muscat Sauvignon Blanc 750ml\nVinho Branco Seco Les Ormes Grande Réserve Frances Muscat Sauvignon Blanc 750ml\nOnde o frescor encontra a eternidade. Les Ormes de Vaugely Muscat Sauvignon é a celebração do verão francês em sua forma mais pura. Este Grande Réserve branco une a exuberância frutada da Muscat com a vivacidade cristalina da Sauvignon Blanc.\nCom um leve e delicado dulçor que dança no paladar, ele é um convite ao prazer imediato. Uma experiência sensorial tão equilibrada que encanta desde o paladar iniciante, em busca de leveza, até o conhecedor mais exigente, que valoriza a complexidade de um terroir privilegiado. Sirva gelado, viva intensamente. O luxo agora tem o sabor da brisa matinal\nPreço: R$94.40\nEstoque atual: 17",
+        "ficha": {
+            "pais": "França",
+            "cor": "branco",
+            "tipo": "vinho",
+            "uvas": [
+                "Muscat",
+                "Sauvignon Blanc"
+            ],
+            "docura": "meio seco",
+            "corpo": "leve",
+            "harmonizacoes": []
+        },
+        "ficha_hash": "3c430d2eb4eae40e"
     },
     {
         "source": "https://www.vilavinhos.com.br/vinho-dal-maso-la-gioia-branco-italia-750ml",
@@ -87,7 +229,24 @@
         "estoque": 40,
         "disponivel": true,
         "is_combo": false,
-        "page_content": "Nome: Vinho Dal Maso La Gioia Branco Garganega 750ml\nDal Maso La Gioia Tinto Branco Itália 750ml\nO Vinho Dal Maso La Gioia Branco Itália 750ml é um rótulo elegante e refrescante da vinícola Dal Maso, localizada na região do Vêneto, tradicional produtora de vinhos italianos. Com coloração amarelo-palha brilhante e reflexos dourados, traz frescor e leveza típicos dos brancos italianos.\nNo nariz, apresenta aromas delicados de frutas brancas, como pêssego e maçã verde, além de notas florais sutis. Em boca, é leve, equilibrado e fresco, com acidez agradável e final persistente.\nEste vinho é uma ótima escolha para momentos descontraídos e dias mais quentes, combinando muito bem com frutos do mar, peixes grelhados, saladas e queijos leves.\nPreço: R$83.90\nEstoque atual: 40"
+        "page_content": "Nome: Vinho Dal Maso La Gioia Branco Garganega 750ml\nDal Maso La Gioia Tinto Branco Itália 750ml\nO Vinho Dal Maso La Gioia Branco Itália 750ml é um rótulo elegante e refrescante da vinícola Dal Maso, localizada na região do Vêneto, tradicional produtora de vinhos italianos. Com coloração amarelo-palha brilhante e reflexos dourados, traz frescor e leveza típicos dos brancos italianos.\nNo nariz, apresenta aromas delicados de frutas brancas, como pêssego e maçã verde, além de notas florais sutis. Em boca, é leve, equilibrado e fresco, com acidez agradável e final persistente.\nEste vinho é uma ótima escolha para momentos descontraídos e dias mais quentes, combinando muito bem com frutos do mar, peixes grelhados, saladas e queijos leves.\nPreço: R$83.90\nEstoque atual: 40",
+        "ficha": {
+            "pais": "Itália",
+            "cor": "branco",
+            "tipo": "vinho",
+            "uvas": [
+                "Garganega"
+            ],
+            "docura": null,
+            "corpo": "leve",
+            "harmonizacoes": [
+                "frutos do mar",
+                "peixes",
+                "saladas",
+                "queijos"
+            ]
+        },
+        "ficha_hash": "a2b3fb0d92f0dde0"
     },
     {
         "source": "https://www.vilavinhos.com.br/vinho-dal-maso-la-gioia-tinto-italiano-750ml",
@@ -96,7 +255,21 @@
         "estoque": 21,
         "disponivel": true,
         "is_combo": false,
-        "page_content": "Nome: Vinho Dal Maso La Gioia Tinto Italiano 750ml\nDal Maso La Gioia Tinto Italiano\nO Vinho Dal Maso La Gioia Tinto Italiano 750ml é um rótulo sofisticado da vinícola Dal Maso, produzida na tradicional região do Vêneto, Itália. De cor rubi intensa com reflexos violáceos, expressa a elegância da enologia italiana em cada taça.\nNo nariz, apresenta aromas intensos de frutas vermelhas maduras, acompanhados por delicadas notas de especiarias e toques florais que trazem complexidade. Em boca, é encorpado, equilibrado e com taninos macios, entregando uma experiência marcante e prazerosa.\nEste vinho harmoniza perfeitamente com carnes vermelhas, massas ao molho encorpado, pratos de caça e queijos curados, sendo ideal tanto para ocasiões especiais quanto para o dia a dia.\nPreço: R$83.90\nEstoque atual: 21"
+        "page_content": "Nome: Vinho Dal Maso La Gioia Tinto Italiano 750ml\nDal Maso La Gioia Tinto Italiano\nO Vinho Dal Maso La Gioia Tinto Italiano 750ml é um rótulo sofisticado da vinícola Dal Maso, produzida na tradicional região do Vêneto, Itália. De cor rubi intensa com reflexos violáceos, expressa a elegância da enologia italiana em cada taça.\nNo nariz, apresenta aromas intensos de frutas vermelhas maduras, acompanhados por delicadas notas de especiarias e toques florais que trazem complexidade. Em boca, é encorpado, equilibrado e com taninos macios, entregando uma experiência marcante e prazerosa.\nEste vinho harmoniza perfeitamente com carnes vermelhas, massas ao molho encorpado, pratos de caça e queijos curados, sendo ideal tanto para ocasiões especiais quanto para o dia a dia.\nPreço: R$83.90\nEstoque atual: 21",
+        "ficha": {
+            "pais": "Itália",
+            "cor": "tinto",
+            "tipo": "vinho",
+            "uvas": [],
+            "docura": null,
+            "corpo": "encorpado",
+            "harmonizacoes": [
+                "carnes vermelhas",
+                "massas",
+                "queijos"
+            ]
+        },
+        "ficha_hash": "37ba683f2031e9b2"
     },
     {
         "source": "https://www.vilavinhos.com.br/vinho-dal-maso-veneto-cabernet-tinto",
@@ -105,7 +278,24 @@
         "estoque": 50,
         "disponivel": true,
         "is_combo": false,
-        "page_content": "Nome: Vinho Dal Maso Veneto Cabernet Tinto\nDal Maso Veneto Cabernet IGT Tinto Italiano\nO Vinho Dal Maso Veneto Cabernet IGT Tinto Italiano 750ml é produzido na renomada região do Vêneto, Itália. De cor rubi intensa com reflexos violáceos, é um Cabernet típico da enologia italiana.\nNo nariz, exibe aromas de frutas vermelhas maduras, como ameixa e cereja, aliados a notas de especiarias. Em boca, apresenta-se encorpado, equilibrado e com taninos macios, garantindo uma experiência agradável e persistente.\nPerfeito para acompanhar carnes vermelhas, massas ao molho encorpado, pratos de caça e queijos curados.\nPreço: R$98.60\nEstoque atual: 50"
+        "page_content": "Nome: Vinho Dal Maso Veneto Cabernet Tinto\nDal Maso Veneto Cabernet IGT Tinto Italiano\nO Vinho Dal Maso Veneto Cabernet IGT Tinto Italiano 750ml é produzido na renomada região do Vêneto, Itália. De cor rubi intensa com reflexos violáceos, é um Cabernet típico da enologia italiana.\nNo nariz, exibe aromas de frutas vermelhas maduras, como ameixa e cereja, aliados a notas de especiarias. Em boca, apresenta-se encorpado, equilibrado e com taninos macios, garantindo uma experiência agradável e persistente.\nPerfeito para acompanhar carnes vermelhas, massas ao molho encorpado, pratos de caça e queijos curados.\nPreço: R$98.60\nEstoque atual: 50",
+        "ficha": {
+            "pais": "Itália",
+            "cor": "tinto",
+            "tipo": "vinho",
+            "uvas": [
+                "Cabernet"
+            ],
+            "docura": null,
+            "corpo": "encorpado",
+            "harmonizacoes": [
+                "carnes vermelhas",
+                "massas",
+                "pratos condimentados",
+                "queijos"
+            ]
+        },
+        "ficha_hash": "f1e826fba157689b"
     },
     {
         "source": "https://www.vilavinhos.com.br/vinho-desfiado-verde-doc-rose-portugal-750ml",
@@ -114,7 +304,20 @@
         "estoque": 15,
         "disponivel": true,
         "is_combo": false,
-        "page_content": "Nome: Vinho Desfiado Vinho Verde DOC Rosé Portugal 750ml\nDesfiado Vinho Verde DOC Branco Rosé\nO Vinho Desfiado Vinho Verde DOC Rosé Portugal 750ml é um rótulo jovem, fresco e vibrante, elaborado na tradicional região do Minho, em Portugal, berço dos Vinhos Verdes. Sua coloração rosada delicada com reflexos salmão revela a leveza e o estilo descontraído desse vinho.\nNo nariz, apresenta aromas de frutas vermelhas frescas, como morango e framboesa, aliados a notas florais. Em boca, é leve, refrescante e frutado, com acidez equilibrada e final agradável.\nPerfeito para dias mais quentes, esse vinho harmoniza muito bem com saladas, frutos do mar, pratos leves e momentos de descontração ao ar livre.\nPreço: R$73.40\nEstoque atual: 15"
+        "page_content": "Nome: Vinho Desfiado Vinho Verde DOC Rosé Portugal 750ml\nDesfiado Vinho Verde DOC Branco Rosé\nO Vinho Desfiado Vinho Verde DOC Rosé Portugal 750ml é um rótulo jovem, fresco e vibrante, elaborado na tradicional região do Minho, em Portugal, berço dos Vinhos Verdes. Sua coloração rosada delicada com reflexos salmão revela a leveza e o estilo descontraído desse vinho.\nNo nariz, apresenta aromas de frutas vermelhas frescas, como morango e framboesa, aliados a notas florais. Em boca, é leve, refrescante e frutado, com acidez equilibrada e final agradável.\nPerfeito para dias mais quentes, esse vinho harmoniza muito bem com saladas, frutos do mar, pratos leves e momentos de descontração ao ar livre.\nPreço: R$73.40\nEstoque atual: 15",
+        "ficha": {
+            "pais": "Portugal",
+            "cor": "rosé",
+            "tipo": "vinho",
+            "uvas": [],
+            "docura": null,
+            "corpo": "leve",
+            "harmonizacoes": [
+                "saladas",
+                "frutos do mar"
+            ]
+        },
+        "ficha_hash": "b3a0c6030e027919"
     },
     {
         "source": "https://www.vilavinhos.com.br/vinho-finca-rivadavia-bonarda-argentino-750ml",
@@ -123,7 +326,24 @@
         "estoque": 55,
         "disponivel": true,
         "is_combo": false,
-        "page_content": "Nome: Vinho Finca Rivadavia Bonarda Argentino 750ml\nVinho Finca Rivadavia Bonarda Argentino 750ml\nO Vinho Finca Rivadavia Bonarda Argentino 750ml é um tinto leve, frutado e encantador, produzido na reconhecida região de Mendoza, na Argentina. A vinícola Finca Rivadavia dá destaque à uva Bonarda, uma das castas mais tradicionais do país, valorizada por sua maciez, cor intensa e aromas vibrantes.\nApresenta coloração rubi profunda com reflexos violáceos e aromas exuberantes de frutas vermelhas e negras frescas, como amora, cereja e framboesa, acompanhadas por notas sutis de especiarias e toques florais.\nEm boca, o Finca Rivadavia Bonarda é suave, equilibrado e aveludado, com taninos delicados e acidez refrescante. O final é frutado e agradável, destacando seu estilo moderno e acessível, ideal para quem busca vinhos argentinos versáteis e fáceis de harmonizar.\nPerfeito para acompanhar massas leves, pizzas, carnes grelhadas e tábuas de frios, é uma excelente opção para o dia a dia, combinando qualidade e prazer em cada taça.\nPreço: R$51.70\nEstoque atual: 55"
+        "page_content": "Nome: Vinho Finca Rivadavia Bonarda Argentino 750ml\nVinho Finca Rivadavia Bonarda Argentino 750ml\nO Vinho Finca Rivadavia Bonarda Argentino 750ml é um tinto leve, frutado e encantador, produzido na reconhecida região de Mendoza, na Argentina. A vinícola Finca Rivadavia dá destaque à uva Bonarda, uma das castas mais tradicionais do país, valorizada por sua maciez, cor intensa e aromas vibrantes.\nApresenta coloração rubi profunda com reflexos violáceos e aromas exuberantes de frutas vermelhas e negras frescas, como amora, cereja e framboesa, acompanhadas por notas sutis de especiarias e toques florais.\nEm boca, o Finca Rivadavia Bonarda é suave, equilibrado e aveludado, com taninos delicados e acidez refrescante. O final é frutado e agradável, destacando seu estilo moderno e acessível, ideal para quem busca vinhos argentinos versáteis e fáceis de harmonizar.\nPerfeito para acompanhar massas leves, pizzas, carnes grelhadas e tábuas de frios, é uma excelente opção para o dia a dia, combinando qualidade e prazer em cada taça.\nPreço: R$51.70\nEstoque atual: 55",
+        "ficha": {
+            "pais": "Argentina",
+            "cor": "tinto",
+            "tipo": "vinho",
+            "uvas": [
+                "Bonarda"
+            ],
+            "docura": null,
+            "corpo": "leve",
+            "harmonizacoes": [
+                "massas",
+                "pizzas",
+                "carnes vermelhas",
+                "embutidos"
+            ]
+        },
+        "ficha_hash": "1fa68de7b64bf876"
     },
     {
         "source": "https://www.vilavinhos.com.br/vinho-finca-rivadavia-bonarda-reserva-argentino-750ml",
@@ -132,7 +352,24 @@
         "estoque": 55,
         "disponivel": true,
         "is_combo": false,
-        "page_content": "Nome: Vinho Finca Rivadavia Bonarda Reserva Argentino 750ml\nVinho Finca Rivadavia Bonarda Reserva Argentino 750ml\nO Vinho Finca Rivadavia Bonarda Reserva Argentino 750ml é um tinto elegante e expressivo, produzido na renomada região de Mendoza, Argentina — uma das áreas mais importantes do mundo para vinhos de qualidade. A vinícola Finca Rivadavia traz neste rótulo toda a autenticidade e o potencial da uva Bonarda, segunda casta tinta mais cultivada do país, conhecida por seu caráter frutado e aveludado.\nApresenta cor rubi intensa com reflexos violáceos e aromas envolventes de frutas negras maduras, como amora e ameixa, complementados por delicadas notas de especiarias, baunilha e toques tostados oriundos do estágio em carvalho.\nEm boca, o Finca Rivadavia Bonarda Reserva é macio, redondo e equilibrado, com taninos sedosos, acidez harmoniosa e final persistente. Um vinho de perfil moderno e prazeroso, ideal para quem aprecia tintos ricos e aromáticos.\nPerfeito para acompanhar massas com molhos vermelhos, carnes grelhadas, risotos e queijos semiduros, é uma excelente escolha para momentos especiais e refeições marcantes.\nPreço: R$63.83\nEstoque atual: 55"
+        "page_content": "Nome: Vinho Finca Rivadavia Bonarda Reserva Argentino 750ml\nVinho Finca Rivadavia Bonarda Reserva Argentino 750ml\nO Vinho Finca Rivadavia Bonarda Reserva Argentino 750ml é um tinto elegante e expressivo, produzido na renomada região de Mendoza, Argentina — uma das áreas mais importantes do mundo para vinhos de qualidade. A vinícola Finca Rivadavia traz neste rótulo toda a autenticidade e o potencial da uva Bonarda, segunda casta tinta mais cultivada do país, conhecida por seu caráter frutado e aveludado.\nApresenta cor rubi intensa com reflexos violáceos e aromas envolventes de frutas negras maduras, como amora e ameixa, complementados por delicadas notas de especiarias, baunilha e toques tostados oriundos do estágio em carvalho.\nEm boca, o Finca Rivadavia Bonarda Reserva é macio, redondo e equilibrado, com taninos sedosos, acidez harmoniosa e final persistente. Um vinho de perfil moderno e prazeroso, ideal para quem aprecia tintos ricos e aromáticos.\nPerfeito para acompanhar massas com molhos vermelhos, carnes grelhadas, risotos e queijos semiduros, é uma excelente escolha para momentos especiais e refeições marcantes.\nPreço: R$63.83\nEstoque atual: 55",
+        "ficha": {
+            "pais": "Argentina",
+            "cor": "tinto",
+            "tipo": "vinho",
+            "uvas": [
+                "Bonarda"
+            ],
+            "docura": null,
+            "corpo": null,
+            "harmonizacoes": [
+                "massas",
+                "carnes vermelhas",
+                "risotos",
+                "queijos"
+            ]
+        },
+        "ficha_hash": "0135ece6349a3703"
     },
     {
         "source": "https://www.vilavinhos.com.br/vinho-finca-rivadavia-chardonnay-argentino-750ml",
@@ -141,7 +378,25 @@
         "estoque": 22,
         "disponivel": true,
         "is_combo": false,
-        "page_content": "Nome: Vinho Finca Rivadavia Chardonnay Argentino 750ml\nVinho Finca Rivadavia Chardonnay Argentino 750ml\nO Vinho Finca Rivadavia Chardonnay Argentino 750ml é um branco elegante e refrescante, produzido na tradicional região de Mendoza, Argentina — referência mundial em vinhos de alta qualidade. A vinícola Finca Rivadavia utiliza uvas Chardonnay selecionadas para elaborar um vinho equilibrado, frutado e versátil, perfeito para diversas ocasiões.\nApresenta cor amarelo-palha clara com reflexos esverdeados e aromas delicados de frutas tropicais e cítricas, como abacaxi, maçã verde e limão-siciliano, acompanhadas por sutis notas florais.\nEm boca, o Finca Rivadavia Chardonnay é leve, fresco e equilibrado, com acidez agradável e textura suave. Seu final é limpo, frutado e refrescante, ideal para quem aprecia vinhos brancos fáceis de beber e cheios de vivacidade.\nExcelente para acompanhar peixes grelhados, frutos do mar, saladas, massas leves e queijos suaves, este Chardonnay argentino é uma opção certeira para o dia a dia e também para momentos de descontração.\nPreço: R$51.70\nEstoque atual: 22"
+        "page_content": "Nome: Vinho Finca Rivadavia Chardonnay Argentino 750ml\nVinho Finca Rivadavia Chardonnay Argentino 750ml\nO Vinho Finca Rivadavia Chardonnay Argentino 750ml é um branco elegante e refrescante, produzido na tradicional região de Mendoza, Argentina — referência mundial em vinhos de alta qualidade. A vinícola Finca Rivadavia utiliza uvas Chardonnay selecionadas para elaborar um vinho equilibrado, frutado e versátil, perfeito para diversas ocasiões.\nApresenta cor amarelo-palha clara com reflexos esverdeados e aromas delicados de frutas tropicais e cítricas, como abacaxi, maçã verde e limão-siciliano, acompanhadas por sutis notas florais.\nEm boca, o Finca Rivadavia Chardonnay é leve, fresco e equilibrado, com acidez agradável e textura suave. Seu final é limpo, frutado e refrescante, ideal para quem aprecia vinhos brancos fáceis de beber e cheios de vivacidade.\nExcelente para acompanhar peixes grelhados, frutos do mar, saladas, massas leves e queijos suaves, este Chardonnay argentino é uma opção certeira para o dia a dia e também para momentos de descontração.\nPreço: R$51.70\nEstoque atual: 22",
+        "ficha": {
+            "pais": "Argentina",
+            "cor": "branco",
+            "tipo": "vinho",
+            "uvas": [
+                "Chardonnay"
+            ],
+            "docura": null,
+            "corpo": "leve",
+            "harmonizacoes": [
+                "peixes",
+                "frutos do mar",
+                "saladas",
+                "massas",
+                "queijos"
+            ]
+        },
+        "ficha_hash": "5825e14552633ae9"
     },
     {
         "source": "https://www.vilavinhos.com.br/vinho-finca-rivadavia-chardonnay-reserva-argentino-750ml",
@@ -150,7 +405,25 @@
         "estoque": 56,
         "disponivel": true,
         "is_combo": false,
-        "page_content": "Nome: Vinho Finca Rivadavia Chardonnay Reserva Argentino 750ml\nVinho Finca Rivadavia Chardonnay Reserva Argentino 750ml\nO Vinho Finca Rivadavia Chardonnay Reserva Argentino 750ml é um branco elegante e aromático, produzido na tradicional região de Mendoza, na Argentina — referência mundial em vinhos de alta qualidade. A vinícola Finca Rivadavia aplica técnicas modernas de vinificação para destacar o frescor e a cremosidade típicos da uva Chardonnay, resultando em um vinho equilibrado e sofisticado.\nApresenta cor amarelo-palha com reflexos dourados e aromas intensos de frutas tropicais, como abacaxi, pêssego e melão, acompanhados por sutis notas de baunilha e manteiga, provenientes de seu breve estágio em carvalho.\nEm boca, o Finca Rivadavia Chardonnay Reserva é encorpado, fresco e cremoso, com excelente equilíbrio entre fruta, acidez e suavidade. Seu final é elegante e persistente, deixando uma sensação agradável e refinada.\nIdeal para harmonizar com frutos do mar, peixes grelhados, aves, massas com molhos leves e queijos cremosos, é um vinho versátil que agrada tanto em refeições especiais quanto em momentos de descontração.\nPreço: R$63.83\nEstoque atual: 56"
+        "page_content": "Nome: Vinho Finca Rivadavia Chardonnay Reserva Argentino 750ml\nVinho Finca Rivadavia Chardonnay Reserva Argentino 750ml\nO Vinho Finca Rivadavia Chardonnay Reserva Argentino 750ml é um branco elegante e aromático, produzido na tradicional região de Mendoza, na Argentina — referência mundial em vinhos de alta qualidade. A vinícola Finca Rivadavia aplica técnicas modernas de vinificação para destacar o frescor e a cremosidade típicos da uva Chardonnay, resultando em um vinho equilibrado e sofisticado.\nApresenta cor amarelo-palha com reflexos dourados e aromas intensos de frutas tropicais, como abacaxi, pêssego e melão, acompanhados por sutis notas de baunilha e manteiga, provenientes de seu breve estágio em carvalho.\nEm boca, o Finca Rivadavia Chardonnay Reserva é encorpado, fresco e cremoso, com excelente equilíbrio entre fruta, acidez e suavidade. Seu final é elegante e persistente, deixando uma sensação agradável e refinada.\nIdeal para harmonizar com frutos do mar, peixes grelhados, aves, massas com molhos leves e queijos cremosos, é um vinho versátil que agrada tanto em refeições especiais quanto em momentos de descontração.\nPreço: R$63.83\nEstoque atual: 56",
+        "ficha": {
+            "pais": "Argentina",
+            "cor": "branco",
+            "tipo": "vinho",
+            "uvas": [
+                "Chardonnay"
+            ],
+            "docura": null,
+            "corpo": "encorpado",
+            "harmonizacoes": [
+                "frutos do mar",
+                "peixes",
+                "aves",
+                "massas",
+                "queijos"
+            ]
+        },
+        "ficha_hash": "ff33afab496aa6e0"
     },
     {
         "source": "https://www.vilavinhos.com.br/vinho-finca-rivadavia-malbec-argentino-750ml",
@@ -159,7 +432,23 @@
         "estoque": 57,
         "disponivel": true,
         "is_combo": false,
-        "page_content": "Nome: Vinho Finca Rivadavia Malbec Argentino 750ml\nVinho Finca Rivadavia Malbec Argentino 750ml\nO Vinho Finca Rivadavia Malbec Argentino 750ml é um tinto expressivo e equilibrado produzido na tradicional região de Mendoza, Argentina — o terroir mais prestigiado do país e berço dos grandes vinhos Malbec. A vinícola Finca Rivadavia se destaca por elaborar rótulos que unem autenticidade, frescor e excelente custo-benefício, refletindo o caráter típico dos vinhos argentinos.\nApresenta cor rubi profunda com reflexos violáceos e aromas intensos de frutas vermelhas e negras maduras, como ameixa e cereja, combinadas a notas sutis de violeta, baunilha e especiarias doces.\nEm boca, o Finca Rivadavia Malbec é macio, frutado e equilibrado, com taninos suaves, acidez moderada e final redondo e agradável. Seu estilo moderno e acessível o torna ideal tanto para o consumo diário quanto para ocasiões especiais.\nExcelente para acompanhar carnes grelhadas, massas com molhos encorpados, empanadas argentinas e queijos semicurados, é um vinho versátil e marcante, fiel à tradição da Malbec de Mendoza.\nPreço: R$51.70\nEstoque atual: 57"
+        "page_content": "Nome: Vinho Finca Rivadavia Malbec Argentino 750ml\nVinho Finca Rivadavia Malbec Argentino 750ml\nO Vinho Finca Rivadavia Malbec Argentino 750ml é um tinto expressivo e equilibrado produzido na tradicional região de Mendoza, Argentina — o terroir mais prestigiado do país e berço dos grandes vinhos Malbec. A vinícola Finca Rivadavia se destaca por elaborar rótulos que unem autenticidade, frescor e excelente custo-benefício, refletindo o caráter típico dos vinhos argentinos.\nApresenta cor rubi profunda com reflexos violáceos e aromas intensos de frutas vermelhas e negras maduras, como ameixa e cereja, combinadas a notas sutis de violeta, baunilha e especiarias doces.\nEm boca, o Finca Rivadavia Malbec é macio, frutado e equilibrado, com taninos suaves, acidez moderada e final redondo e agradável. Seu estilo moderno e acessível o torna ideal tanto para o consumo diário quanto para ocasiões especiais.\nExcelente para acompanhar carnes grelhadas, massas com molhos encorpados, empanadas argentinas e queijos semicurados, é um vinho versátil e marcante, fiel à tradição da Malbec de Mendoza.\nPreço: R$51.70\nEstoque atual: 57",
+        "ficha": {
+            "pais": "Argentina",
+            "cor": "tinto",
+            "tipo": "vinho",
+            "uvas": [
+                "Malbec"
+            ],
+            "docura": null,
+            "corpo": null,
+            "harmonizacoes": [
+                "carnes vermelhas",
+                "massas",
+                "queijos"
+            ]
+        },
+        "ficha_hash": "133bc37c2417cbd7"
     },
     {
         "source": "https://www.vilavinhos.com.br/vinho-finca-rivadavia-malbec-reserva-argentino-750ml",
@@ -168,7 +457,23 @@
         "estoque": 57,
         "disponivel": true,
         "is_combo": false,
-        "page_content": "Nome: Vinho Finca Rivadavia Malbec Reserva Argentino 750ml\nVinho Finca Rivadavia Malbec Reserva Argentino 750ml\nO Vinho Finca Rivadavia Malbec Reserva Argentino 750ml é um tinto encorpado e elegante produzido na prestigiada região de Mendoza, Argentina — reconhecida mundialmente como o berço dos melhores vinhos Malbec. A marca Finca Rivadavia combina tradição e modernidade na vinificação, resultando em rótulos equilibrados, aromáticos e de excelente custo-benefício.\nApresenta cor vermelho-rubi intensa com reflexos violáceos e aromas marcantes de frutas vermelhas maduras, como ameixa e cereja, aliados a notas de baunilha, chocolate e leve toque tostado, provenientes do estágio em barricas de carvalho.\nEm boca, o Finca Rivadavia Malbec Reserva é macio, estruturado e envolvente, com taninos finos, acidez equilibrada e um final longo e persistente. É um vinho que expressa toda a força e elegância do terroir mendocino.\nIdeal para harmonizar com carnes grelhadas, massas com molhos intensos, queijos curados e pratos da culinária argentina, este rótulo é a escolha certa para quem busca um vinho encorpado, expressivo e com personalidade.\nPreço: R$63.83\nEstoque atual: 57"
+        "page_content": "Nome: Vinho Finca Rivadavia Malbec Reserva Argentino 750ml\nVinho Finca Rivadavia Malbec Reserva Argentino 750ml\nO Vinho Finca Rivadavia Malbec Reserva Argentino 750ml é um tinto encorpado e elegante produzido na prestigiada região de Mendoza, Argentina — reconhecida mundialmente como o berço dos melhores vinhos Malbec. A marca Finca Rivadavia combina tradição e modernidade na vinificação, resultando em rótulos equilibrados, aromáticos e de excelente custo-benefício.\nApresenta cor vermelho-rubi intensa com reflexos violáceos e aromas marcantes de frutas vermelhas maduras, como ameixa e cereja, aliados a notas de baunilha, chocolate e leve toque tostado, provenientes do estágio em barricas de carvalho.\nEm boca, o Finca Rivadavia Malbec Reserva é macio, estruturado e envolvente, com taninos finos, acidez equilibrada e um final longo e persistente. É um vinho que expressa toda a força e elegância do terroir mendocino.\nIdeal para harmonizar com carnes grelhadas, massas com molhos intensos, queijos curados e pratos da culinária argentina, este rótulo é a escolha certa para quem busca um vinho encorpado, expressivo e com personalidade.\nPreço: R$63.83\nEstoque atual: 57",
+        "ficha": {
+            "pais": "Argentina",
+            "cor": "tinto",
+            "tipo": "vinho",
+            "uvas": [
+                "Malbec"
+            ],
+            "docura": null,
+            "corpo": "encorpado",
+            "harmonizacoes": [
+                "carnes vermelhas",
+                "massas",
+                "queijos"
+            ]
+        },
+        "ficha_hash": "1c7d541fb60b9a45"
     },
     {
         "source": "https://www.vilavinhos.com.br/vinho-finca-rivadavia-rose-malbec-argentino-750ml",
@@ -177,7 +482,25 @@
         "estoque": null,
         "disponivel": true,
         "is_combo": false,
-        "page_content": "Nome: Vinho Finca Rivadavia Rosé Malbec Argentino 750ml\nVinho Finca Rivadavia Rosé Malbec Argentino 750ml\nO Vinho Finca Rivadavia Rosé Malbec Argentino 750ml é um rosé encantador, leve e refrescante, produzido na região de Mendoza, Argentina — referência mundial na elaboração de vinhos de qualidade. A vinícola Finca Rivadavia mostra neste rótulo toda a versatilidade da uva Malbec, tradicionalmente usada em tintos, mas que aqui ganha uma interpretação delicada e vibrante.\nApresenta coloração rosada clara com reflexos salmão e aromas intensos de frutas vermelhas frescas, como morango e cereja, combinadas a notas florais e cítricas que reforçam seu perfil jovem e aromático.\nEm boca, o Finca Rivadavia Rosé Malbec é leve, equilibrado e refrescante, com acidez viva e textura suave. Seu final é frutado e persistente, perfeito para quem busca um vinho agradável e fácil de beber.\nIdeal para acompanhar saladas, peixes grelhados, frutos do mar, massas leves e queijos frescos, é uma excelente opção para dias quentes e momentos descontraídos.\nPreço: R$51.70\nDisponibilidade: imediata"
+        "page_content": "Nome: Vinho Finca Rivadavia Rosé Malbec Argentino 750ml\nVinho Finca Rivadavia Rosé Malbec Argentino 750ml\nO Vinho Finca Rivadavia Rosé Malbec Argentino 750ml é um rosé encantador, leve e refrescante, produzido na região de Mendoza, Argentina — referência mundial na elaboração de vinhos de qualidade. A vinícola Finca Rivadavia mostra neste rótulo toda a versatilidade da uva Malbec, tradicionalmente usada em tintos, mas que aqui ganha uma interpretação delicada e vibrante.\nApresenta coloração rosada clara com reflexos salmão e aromas intensos de frutas vermelhas frescas, como morango e cereja, combinadas a notas florais e cítricas que reforçam seu perfil jovem e aromático.\nEm boca, o Finca Rivadavia Rosé Malbec é leve, equilibrado e refrescante, com acidez viva e textura suave. Seu final é frutado e persistente, perfeito para quem busca um vinho agradável e fácil de beber.\nIdeal para acompanhar saladas, peixes grelhados, frutos do mar, massas leves e queijos frescos, é uma excelente opção para dias quentes e momentos descontraídos.\nPreço: R$51.70\nDisponibilidade: imediata",
+        "ficha": {
+            "pais": "Argentina",
+            "cor": "rosé",
+            "tipo": "vinho",
+            "uvas": [
+                "Malbec"
+            ],
+            "docura": null,
+            "corpo": "leve",
+            "harmonizacoes": [
+                "saladas",
+                "peixes",
+                "frutos do mar",
+                "massas",
+                "queijos"
+            ]
+        },
+        "ficha_hash": "20fbc9e00ac90a83"
     },
     {
         "source": "https://www.vilavinhos.com.br/vinho-finca-rivadavia-syrah-argentino-750ml",
@@ -186,7 +509,24 @@
         "estoque": 36,
         "disponivel": true,
         "is_combo": false,
-        "page_content": "Nome: Vinho Finca Rivadavia Syrah Argentino 750ml\nVinho Finca Rivadavia Syrah Argentino 750ml\nO Vinho Finca Rivadavia Syrah Argentino 750ml é um tinto expressivo e envolvente, produzido na prestigiada região de Mendoza, na Argentina — reconhecida internacionalmente pela excelência de seus vinhos. A vinícola Finca Rivadavia elabora este rótulo com uvas Syrah selecionadas, revelando toda a intensidade e elegância dessa casta emblemática.\nApresenta cor vermelho-rubi profunda com reflexos púrpura e aromas marcantes de frutas negras maduras, como amora e mirtilo, mescladas a notas de especiarias, pimenta-preta e leve toque defumado.\nEm boca, o Finca Rivadavia Syrah é encorpado, macio e equilibrado, com taninos redondos, acidez agradável e final persistente. Seu estilo combina potência e suavidade, tornando-o um vinho versátil e muito agradável ao paladar.\nIdeal para harmonizar com carnes grelhadas, massas ao molho escuro, cordeiro, embutidos e queijos curados, é uma excelente opção para quem busca um tinto argentino intenso e aromático.\nPreço: R$51.70\nEstoque atual: 36"
+        "page_content": "Nome: Vinho Finca Rivadavia Syrah Argentino 750ml\nVinho Finca Rivadavia Syrah Argentino 750ml\nO Vinho Finca Rivadavia Syrah Argentino 750ml é um tinto expressivo e envolvente, produzido na prestigiada região de Mendoza, na Argentina — reconhecida internacionalmente pela excelência de seus vinhos. A vinícola Finca Rivadavia elabora este rótulo com uvas Syrah selecionadas, revelando toda a intensidade e elegância dessa casta emblemática.\nApresenta cor vermelho-rubi profunda com reflexos púrpura e aromas marcantes de frutas negras maduras, como amora e mirtilo, mescladas a notas de especiarias, pimenta-preta e leve toque defumado.\nEm boca, o Finca Rivadavia Syrah é encorpado, macio e equilibrado, com taninos redondos, acidez agradável e final persistente. Seu estilo combina potência e suavidade, tornando-o um vinho versátil e muito agradável ao paladar.\nIdeal para harmonizar com carnes grelhadas, massas ao molho escuro, cordeiro, embutidos e queijos curados, é uma excelente opção para quem busca um tinto argentino intenso e aromático.\nPreço: R$51.70\nEstoque atual: 36",
+        "ficha": {
+            "pais": "Argentina",
+            "cor": "tinto",
+            "tipo": "vinho",
+            "uvas": [
+                "Syrah"
+            ],
+            "docura": null,
+            "corpo": "encorpado",
+            "harmonizacoes": [
+                "carnes vermelhas",
+                "massas",
+                "embutidos",
+                "queijos"
+            ]
+        },
+        "ficha_hash": "670a401a25b3cf69"
     },
     {
         "source": "https://www.vilavinhos.com.br/vinho-finca-rivadavia-torrontes-argentino-750ml",
@@ -195,7 +535,25 @@
         "estoque": 30,
         "disponivel": true,
         "is_combo": false,
-        "page_content": "Nome: Vinho Finca Rivadavia Torrontés Argentino 750ml\nVinho Finca Rivadavia Torrontés Argentino 750ml\nO Vinho Finca Rivadavia Torrontés Argentino 750ml é um branco aromático, fresco e vibrante, produzido na região de Mendoza, Argentina — uma das áreas mais reconhecidas do país pela qualidade de seus vinhos brancos. A vinícola Finca Rivadavia elabora este rótulo com a uva Torrontés, variedade emblemática argentina conhecida por seus aromas intensos e caráter floral.\nApresenta cor amarelo-palha com reflexos esverdeados e aromas exuberantes de flores brancas, pêssego e frutas cítricas, que revelam sua personalidade delicada e expressiva.\nEm boca, o Finca Rivadavia Torrontés é leve, fresco e equilibrado, com acidez viva e final aromático e prolongado. Seu estilo combina suavidade e intensidade, tornando-o ideal para quem busca vinhos brancos perfumados e refrescantes.\nPerfeito para harmonizar com peixes, frutos do mar, saladas, culinária oriental e pratos levemente condimentados, é um vinho versátil que agrada facilmente aos paladares que apreciam brancos aromáticos e elegantes.\nPreço: R$51.70\nEstoque atual: 30"
+        "page_content": "Nome: Vinho Finca Rivadavia Torrontés Argentino 750ml\nVinho Finca Rivadavia Torrontés Argentino 750ml\nO Vinho Finca Rivadavia Torrontés Argentino 750ml é um branco aromático, fresco e vibrante, produzido na região de Mendoza, Argentina — uma das áreas mais reconhecidas do país pela qualidade de seus vinhos brancos. A vinícola Finca Rivadavia elabora este rótulo com a uva Torrontés, variedade emblemática argentina conhecida por seus aromas intensos e caráter floral.\nApresenta cor amarelo-palha com reflexos esverdeados e aromas exuberantes de flores brancas, pêssego e frutas cítricas, que revelam sua personalidade delicada e expressiva.\nEm boca, o Finca Rivadavia Torrontés é leve, fresco e equilibrado, com acidez viva e final aromático e prolongado. Seu estilo combina suavidade e intensidade, tornando-o ideal para quem busca vinhos brancos perfumados e refrescantes.\nPerfeito para harmonizar com peixes, frutos do mar, saladas, culinária oriental e pratos levemente condimentados, é um vinho versátil que agrada facilmente aos paladares que apreciam brancos aromáticos e elegantes.\nPreço: R$51.70\nEstoque atual: 30",
+        "ficha": {
+            "pais": "Argentina",
+            "cor": "branco",
+            "tipo": "vinho",
+            "uvas": [
+                "Torrontés"
+            ],
+            "docura": null,
+            "corpo": "leve",
+            "harmonizacoes": [
+                "peixes",
+                "frutos do mar",
+                "saladas",
+                "comida asiática",
+                "pratos condimentados"
+            ]
+        },
+        "ficha_hash": "f1801c64e2166638"
     },
     {
         "source": "https://www.vilavinhos.com.br/vinho-frances-tinto-suck-my-duck-syrah-grenache-750ml",
@@ -204,7 +562,24 @@
         "estoque": 18,
         "disponivel": true,
         "is_combo": false,
-        "page_content": "Nome: Vinho Francês Tinto Suck My Duck Syrah Grenache 750ml\nVinho Suck My Duck Syrah-Grenache Premium\nO vinho Suck My Duck da Vignobles Vellas é um tinto premium, descrito como ousado e moderno, que \"chegou para quebrar as regras\" do vinho tradicional.\nO Syrah-Grenache Suck My Duck da Vignobles Vellas impressiona com sua cor púrpura profunda e um bouquet complexo de frutas vermelhas e pretas.\nNo paladar, o vinho é elegante e macio, com taninos aveludados, acidez média e um final sedoso. Ideal para acompanhar com pratos de pato, massas e queijos.\nGraduação alcoólica 15,5%.\nContém 750ml.\nVinho importado da França.\nEAN: 3701086311468\nPreço: R$109.00\nEstoque atual: 18"
+        "page_content": "Nome: Vinho Francês Tinto Suck My Duck Syrah Grenache 750ml\nVinho Suck My Duck Syrah-Grenache Premium\nO vinho Suck My Duck da Vignobles Vellas é um tinto premium, descrito como ousado e moderno, que \"chegou para quebrar as regras\" do vinho tradicional.\nO Syrah-Grenache Suck My Duck da Vignobles Vellas impressiona com sua cor púrpura profunda e um bouquet complexo de frutas vermelhas e pretas.\nNo paladar, o vinho é elegante e macio, com taninos aveludados, acidez média e um final sedoso. Ideal para acompanhar com pratos de pato, massas e queijos.\nGraduação alcoólica 15,5%.\nContém 750ml.\nVinho importado da França.\nEAN: 3701086311468\nPreço: R$109.00\nEstoque atual: 18",
+        "ficha": {
+            "pais": "França",
+            "cor": "tinto",
+            "tipo": "vinho",
+            "uvas": [
+                "Syrah",
+                "Grenache"
+            ],
+            "docura": null,
+            "corpo": null,
+            "harmonizacoes": [
+                "aves",
+                "massas",
+                "queijos"
+            ]
+        },
+        "ficha_hash": "628300a6ddb3d09e"
     },
     {
         "source": "https://www.vilavinhos.com.br/vinho-marchigue-liebre-cabernet-sauvignon-tinto-chileno-750ml",
@@ -213,7 +588,23 @@
         "estoque": 3,
         "disponivel": true,
         "is_combo": false,
-        "page_content": "Nome: Vinho Marchigue Liebre Gran Reserva Cabernet Sauv. Tinto 750ml\nMarchigue Liebre Cabernet Sauvignon Tinto Chileno\nO Vinho Marchigue Liebre Cabernet Sauvignon Tinto Chileno 750ml é um rótulo expressivo do Chile, elaborado a partir de uvas Cabernet Sauvignon, uma das variedades mais icônicas do país. De coloração rubi intensa, apresenta toda a tipicidade dos tintos chilenos.\nNo nariz, revela aromas marcantes de frutas vermelhas maduras, como cereja e amora, acompanhados por sutis notas de especiarias e toques de baunilha. Em boca, mostra-se encorpado, equilibrado e com taninos macios, entregando uma experiência aveludada e persistente.\nPerfeito para acompanhar carnes vermelhas grelhadas, massas ao molho encorpado e queijos curados, é uma excelente escolha tanto para o dia a dia quanto para ocasiões especiais.\nPreço: R$176.30\nEstoque atual: 3"
+        "page_content": "Nome: Vinho Marchigue Liebre Gran Reserva Cabernet Sauv. Tinto 750ml\nMarchigue Liebre Cabernet Sauvignon Tinto Chileno\nO Vinho Marchigue Liebre Cabernet Sauvignon Tinto Chileno 750ml é um rótulo expressivo do Chile, elaborado a partir de uvas Cabernet Sauvignon, uma das variedades mais icônicas do país. De coloração rubi intensa, apresenta toda a tipicidade dos tintos chilenos.\nNo nariz, revela aromas marcantes de frutas vermelhas maduras, como cereja e amora, acompanhados por sutis notas de especiarias e toques de baunilha. Em boca, mostra-se encorpado, equilibrado e com taninos macios, entregando uma experiência aveludada e persistente.\nPerfeito para acompanhar carnes vermelhas grelhadas, massas ao molho encorpado e queijos curados, é uma excelente escolha tanto para o dia a dia quanto para ocasiões especiais.\nPreço: R$176.30\nEstoque atual: 3",
+        "ficha": {
+            "pais": "Chile",
+            "cor": "tinto",
+            "tipo": "vinho",
+            "uvas": [
+                "Cabernet Sauvignon"
+            ],
+            "docura": null,
+            "corpo": "encorpado",
+            "harmonizacoes": [
+                "carnes vermelhas",
+                "massas",
+                "queijos"
+            ]
+        },
+        "ficha_hash": "e02819b2e6b8a63d"
     },
     {
         "source": "https://www.vilavinhos.com.br/vinho-maria-vitoria-sweet-frizzante-rose",
@@ -222,7 +613,22 @@
         "estoque": 4,
         "disponivel": true,
         "is_combo": false,
-        "page_content": "Nome: Vinho Maria Vitória Sweet Frizzante Rosé\nMaria Vitória Sweet Frizzante Rosé\n.O Maria Vitória Branco Português é um vinho encantador que se destaca por sua cor límpida com nuances de salmão, oferecendo uma experiência visual tão atraente quanto o seu sabor. Este vinho é uma verdadeira celebração da frescura e da elegância, características marcantes da vinicultura portuguesa.\nNo nariz, o Maria Vitória Branco revela um aroma frutado, com notas delicadas de morango e framboesa, que evocam a suavidade dos frutos vermelhos frescos.\nNa boca, o vinho é igualmente cativante, com sabores vibrantes de frutos vermelhos e uma acidez perfeitamente equilibrada. O final é refrescante, tornando-o uma escolha ideal para momentos de descontração e prazer.\nEste vinho harmoniza de forma sublime com saladas de frutos do mar, carnes suaves e pratos da cozinha asiática, oferecendo versatilidade e sofisticação em qualquer refeição.\nPreço: R$37.84\nEstoque atual: 4"
+        "page_content": "Nome: Vinho Maria Vitória Sweet Frizzante Rosé\nMaria Vitória Sweet Frizzante Rosé\n.O Maria Vitória Branco Português é um vinho encantador que se destaca por sua cor límpida com nuances de salmão, oferecendo uma experiência visual tão atraente quanto o seu sabor. Este vinho é uma verdadeira celebração da frescura e da elegância, características marcantes da vinicultura portuguesa.\nNo nariz, o Maria Vitória Branco revela um aroma frutado, com notas delicadas de morango e framboesa, que evocam a suavidade dos frutos vermelhos frescos.\nNa boca, o vinho é igualmente cativante, com sabores vibrantes de frutos vermelhos e uma acidez perfeitamente equilibrada. O final é refrescante, tornando-o uma escolha ideal para momentos de descontração e prazer.\nEste vinho harmoniza de forma sublime com saladas de frutos do mar, carnes suaves e pratos da cozinha asiática, oferecendo versatilidade e sofisticação em qualquer refeição.\nPreço: R$37.84\nEstoque atual: 4",
+        "ficha": {
+            "pais": "Portugal",
+            "cor": "rosé",
+            "tipo": "frisante",
+            "uvas": [],
+            "docura": "doce",
+            "corpo": "médio",
+            "harmonizacoes": [
+                "saladas",
+                "frutos do mar",
+                "aves",
+                "comida asiática"
+            ]
+        },
+        "ficha_hash": "b7996848a1afb92f"
     },
     {
         "source": "https://www.vilavinhos.com.br/vinho-pailimo-cabernet-sauvignon-tinto-chileno-750ml",
@@ -231,7 +637,23 @@
         "estoque": 62,
         "disponivel": true,
         "is_combo": false,
-        "page_content": "Nome: Vinho Pailimo Cabernet Sauvignon Tinto Chileno 750ml\nPailimo Vinho Cabernet Sauvignon Tinto Chileno\nO Vinho Pailimo Cabernet Sauvignon Tinto Chileno 750ml é um rótulo que traduz a tradição e a qualidade dos tintos chilenos. Produzido com a uva Cabernet Sauvignon, apresenta cor rubi intensa com reflexos violáceos, revelando sua juventude e vivacidade.\nNo nariz, entrega aromas de frutas vermelhas maduras, como cereja e ameixa, combinados a toques de especiarias. Em boca, é encorpado, equilibrado e elegante, com taninos macios e final agradável.\nUma ótima escolha para harmonizar com carnes vermelhas, massas ao molho encorpado e queijos médios a curados.\nPreço: R$41.90\nEstoque atual: 62"
+        "page_content": "Nome: Vinho Pailimo Cabernet Sauvignon Tinto Chileno 750ml\nPailimo Vinho Cabernet Sauvignon Tinto Chileno\nO Vinho Pailimo Cabernet Sauvignon Tinto Chileno 750ml é um rótulo que traduz a tradição e a qualidade dos tintos chilenos. Produzido com a uva Cabernet Sauvignon, apresenta cor rubi intensa com reflexos violáceos, revelando sua juventude e vivacidade.\nNo nariz, entrega aromas de frutas vermelhas maduras, como cereja e ameixa, combinados a toques de especiarias. Em boca, é encorpado, equilibrado e elegante, com taninos macios e final agradável.\nUma ótima escolha para harmonizar com carnes vermelhas, massas ao molho encorpado e queijos médios a curados.\nPreço: R$41.90\nEstoque atual: 62",
+        "ficha": {
+            "pais": "Chile",
+            "cor": "tinto",
+            "tipo": "vinho",
+            "uvas": [
+                "Cabernet Sauvignon"
+            ],
+            "docura": null,
+            "corpo": "encorpado",
+            "harmonizacoes": [
+                "carnes vermelhas",
+                "massas",
+                "queijos"
+            ]
+        },
+        "ficha_hash": "92a03968a6ea2ba3"
     },
     {
         "source": "https://www.vilavinhos.com.br/vinho-pailimo-carmenere-tinto-chileno-750ml",
@@ -240,7 +662,24 @@
         "estoque": 10,
         "disponivel": true,
         "is_combo": false,
-        "page_content": "Nome: Vinho Pailimo Carménère Tinto Chileno 750ml\nPailimo Vinho Carménère Tinto Chileno\nO Vinho Pailimo Carménère Tinto Chileno 750ml é um rótulo típico do Chile, país reconhecido mundialmente pela excelência na produção da uva Carménère. De cor rubi intensa com reflexos violáceos, entrega uma experiência rica e marcante.\nNo nariz, apresenta aromas de frutas negras maduras, como amora e mirtilo, combinados a notas de especiarias e toques sutis de pimenta. Em boca, é macio, redondo e equilibrado, com taninos sedosos e final persistente.\nHarmoniza perfeitamente com carnes grelhadas, massas ao molho de tomate, queijos médios e pratos da culinária mediterrânea.\nPreço: R$41.90\nEstoque atual: 10"
+        "page_content": "Nome: Vinho Pailimo Carménère Tinto Chileno 750ml\nPailimo Vinho Carménère Tinto Chileno\nO Vinho Pailimo Carménère Tinto Chileno 750ml é um rótulo típico do Chile, país reconhecido mundialmente pela excelência na produção da uva Carménère. De cor rubi intensa com reflexos violáceos, entrega uma experiência rica e marcante.\nNo nariz, apresenta aromas de frutas negras maduras, como amora e mirtilo, combinados a notas de especiarias e toques sutis de pimenta. Em boca, é macio, redondo e equilibrado, com taninos sedosos e final persistente.\nHarmoniza perfeitamente com carnes grelhadas, massas ao molho de tomate, queijos médios e pratos da culinária mediterrânea.\nPreço: R$41.90\nEstoque atual: 10",
+        "ficha": {
+            "pais": "Chile",
+            "cor": "tinto",
+            "tipo": "vinho",
+            "uvas": [
+                "Carménère"
+            ],
+            "docura": null,
+            "corpo": null,
+            "harmonizacoes": [
+                "carnes vermelhas",
+                "massas",
+                "queijos",
+                "comida asiática"
+            ]
+        },
+        "ficha_hash": "7a03ad8b7efdaca5"
     },
     {
         "source": "https://www.vilavinhos.com.br/vinho-pailimo-gran-reserva-cabernet-sauvignon-tinto-chileno-750ml",
@@ -249,7 +688,23 @@
         "estoque": 40,
         "disponivel": true,
         "is_combo": false,
-        "page_content": "Nome: Vinho Pailimo Gran Reserva Cabernet Sauvignon Tinto 750ml\nPailimo Gran Reserva Cabernet Sauvignon Tinto Chileno\nO Vinho Pailimo Gran Reserva Cabernet Sauvignon Tinto Chileno 750ml é um rótulo premium do Chile, elaborado com uvas Cabernet Sauvignon selecionadas em vinhedos de alta qualidade. De cor rubi profunda, expressa potência e sofisticação em cada taça.\nNo nariz, apresenta aromas intensos de frutas vermelhas maduras, como cereja e amora, combinados a notas de especiarias, baunilha e leves toques de madeira. Em boca, é encorpado, estruturado e elegante, com taninos firmes e final prolongado.\nUm vinho ideal para harmonizar com carnes vermelhas assadas, cordeiro, massas ao molho encorpado e queijos curados.\nPreço: R$92.30\nEstoque atual: 40"
+        "page_content": "Nome: Vinho Pailimo Gran Reserva Cabernet Sauvignon Tinto 750ml\nPailimo Gran Reserva Cabernet Sauvignon Tinto Chileno\nO Vinho Pailimo Gran Reserva Cabernet Sauvignon Tinto Chileno 750ml é um rótulo premium do Chile, elaborado com uvas Cabernet Sauvignon selecionadas em vinhedos de alta qualidade. De cor rubi profunda, expressa potência e sofisticação em cada taça.\nNo nariz, apresenta aromas intensos de frutas vermelhas maduras, como cereja e amora, combinados a notas de especiarias, baunilha e leves toques de madeira. Em boca, é encorpado, estruturado e elegante, com taninos firmes e final prolongado.\nUm vinho ideal para harmonizar com carnes vermelhas assadas, cordeiro, massas ao molho encorpado e queijos curados.\nPreço: R$92.30\nEstoque atual: 40",
+        "ficha": {
+            "pais": "Chile",
+            "cor": "tinto",
+            "tipo": "vinho",
+            "uvas": [
+                "Cabernet Sauvignon"
+            ],
+            "docura": "seco",
+            "corpo": "encorpado",
+            "harmonizacoes": [
+                "carnes vermelhas",
+                "massas",
+                "queijos"
+            ]
+        },
+        "ficha_hash": "e14fed4d9cfb28e2"
     },
     {
         "source": "https://www.vilavinhos.com.br/vinho-pailimo-late-harvest-branco-chileno-500ml",
@@ -258,7 +713,22 @@
         "estoque": 27,
         "disponivel": true,
         "is_combo": false,
-        "page_content": "Nome: Vinho Pailimo Late Harvest Branco Chileno 500ml (Colheita tardia)\nPailimo Vinho Late Harvest Branco (Colheita Tardia) Chileno\nO Pailimo Vinho Late Harvest Branco Chileno é uma expressão sofisticada e elegante, com uma cor dourada delicada que reflete sua doçura e complexidade.\nNo nariz, este vinho oferece um bouquet aromático envolvente, com notas ricas de pêssego, damasco e mel, que trazem uma sensação de frescor e doçura ao mesmo tempo.\nEm boca, o Pailimo Late Harvest é redondo e bem estruturado, com uma acidez equilibrada que complementa perfeitamente seu acabamento doce e agradável, proporcionando uma experiência de degustação suave e harmoniosa.\nEste vinho é ideal para harmonizar com carnes brancas, peixes, frutos do mar e queijos suaves, onde sua doçura e acidez equilibrada elevam os sabores dos pratos, criando combinações deliciosas e memoráveis.\nPreço: R$55.55\nEstoque atual: 27"
+        "page_content": "Nome: Vinho Pailimo Late Harvest Branco Chileno 500ml (Colheita tardia)\nPailimo Vinho Late Harvest Branco (Colheita Tardia) Chileno\nO Pailimo Vinho Late Harvest Branco Chileno é uma expressão sofisticada e elegante, com uma cor dourada delicada que reflete sua doçura e complexidade.\nNo nariz, este vinho oferece um bouquet aromático envolvente, com notas ricas de pêssego, damasco e mel, que trazem uma sensação de frescor e doçura ao mesmo tempo.\nEm boca, o Pailimo Late Harvest é redondo e bem estruturado, com uma acidez equilibrada que complementa perfeitamente seu acabamento doce e agradável, proporcionando uma experiência de degustação suave e harmoniosa.\nEste vinho é ideal para harmonizar com carnes brancas, peixes, frutos do mar e queijos suaves, onde sua doçura e acidez equilibrada elevam os sabores dos pratos, criando combinações deliciosas e memoráveis.\nPreço: R$55.55\nEstoque atual: 27",
+        "ficha": {
+            "pais": "Chile",
+            "cor": "branco",
+            "tipo": "vinho",
+            "uvas": [],
+            "docura": "doce",
+            "corpo": "médio",
+            "harmonizacoes": [
+                "carnes vermelhas",
+                "peixes",
+                "frutos do mar",
+                "queijos"
+            ]
+        },
+        "ficha_hash": "980f529aad930515"
     },
     {
         "source": "https://www.vilavinhos.com.br/vinho-pailimo-malbec-tinto-chileno-750ml",
@@ -267,7 +737,24 @@
         "estoque": 58,
         "disponivel": true,
         "is_combo": false,
-        "page_content": "Nome: Vinho Pailimo Malbec Tinto Chileno 750ml\nPailimo Vinho Malbec Tinto Chileno\nO Vinho Pailimo Malbec Tinto Chileno 750ml é um rótulo expressivo do Chile, elaborado com a uva Malbec, tradicionalmente conhecida por sua intensidade e caráter marcante. De cor rubi profunda, apresenta estrutura e frescor em cada taça.\nNo nariz, revela aromas de frutas vermelhas maduras, como ameixa e cereja, combinados a toques sutis de especiarias. Em boca, é encorpado, macio e equilibrado, com taninos aveludados e final persistente.\nUm vinho versátil que harmoniza muito bem com carnes grelhadas, massas ao molho encorpado, pizzas e queijos médios.\nPreço: R$41.90\nEstoque atual: 58"
+        "page_content": "Nome: Vinho Pailimo Malbec Tinto Chileno 750ml\nPailimo Vinho Malbec Tinto Chileno\nO Vinho Pailimo Malbec Tinto Chileno 750ml é um rótulo expressivo do Chile, elaborado com a uva Malbec, tradicionalmente conhecida por sua intensidade e caráter marcante. De cor rubi profunda, apresenta estrutura e frescor em cada taça.\nNo nariz, revela aromas de frutas vermelhas maduras, como ameixa e cereja, combinados a toques sutis de especiarias. Em boca, é encorpado, macio e equilibrado, com taninos aveludados e final persistente.\nUm vinho versátil que harmoniza muito bem com carnes grelhadas, massas ao molho encorpado, pizzas e queijos médios.\nPreço: R$41.90\nEstoque atual: 58",
+        "ficha": {
+            "pais": "Chile",
+            "cor": "tinto",
+            "tipo": "vinho",
+            "uvas": [
+                "Malbec"
+            ],
+            "docura": null,
+            "corpo": "encorpado",
+            "harmonizacoes": [
+                "carnes vermelhas",
+                "massas",
+                "pizzas",
+                "queijos"
+            ]
+        },
+        "ficha_hash": "e8151ef441a84617"
     },
     {
         "source": "https://www.vilavinhos.com.br/vinho-pailimo-merlot-tinto-chileno-750ml",
@@ -276,7 +763,24 @@
         "estoque": 44,
         "disponivel": true,
         "is_combo": false,
-        "page_content": "Nome: Vinho Pailimo Merlot Tinto Chileno 750ml\nPailimo Vinho Merlot Tinto Chileno\nO Vinho Pailimo Merlot Tinto Chileno 750ml é um rótulo versátil e elegante do Chile, elaborado com a uva Merlot, que se destaca por sua maciez e caráter frutado. De cor rubi intensa, é um vinho acessível e fácil de agradar.\nNo nariz, apresenta aromas de frutas vermelhas maduras, como framboesa e cereja, combinados a notas sutis de especiarias. Em boca, é macio, equilibrado e redondo, com taninos aveludados e final agradável.\nIdeal para harmonizar com carnes brancas, massas leves, pizzas e queijos suaves, sendo uma excelente opção para momentos descontraídos.\nPreço: R$41.90\nEstoque atual: 44"
+        "page_content": "Nome: Vinho Pailimo Merlot Tinto Chileno 750ml\nPailimo Vinho Merlot Tinto Chileno\nO Vinho Pailimo Merlot Tinto Chileno 750ml é um rótulo versátil e elegante do Chile, elaborado com a uva Merlot, que se destaca por sua maciez e caráter frutado. De cor rubi intensa, é um vinho acessível e fácil de agradar.\nNo nariz, apresenta aromas de frutas vermelhas maduras, como framboesa e cereja, combinados a notas sutis de especiarias. Em boca, é macio, equilibrado e redondo, com taninos aveludados e final agradável.\nIdeal para harmonizar com carnes brancas, massas leves, pizzas e queijos suaves, sendo uma excelente opção para momentos descontraídos.\nPreço: R$41.90\nEstoque atual: 44",
+        "ficha": {
+            "pais": "Chile",
+            "cor": "tinto",
+            "tipo": "vinho",
+            "uvas": [
+                "Merlot"
+            ],
+            "docura": null,
+            "corpo": null,
+            "harmonizacoes": [
+                "carnes vermelhas",
+                "massas",
+                "pizzas",
+                "queijos"
+            ]
+        },
+        "ficha_hash": "12fe73ae2d943cbb"
     },
     {
         "source": "https://www.vilavinhos.com.br/vinho-pailimo-pinot-noir-tinto-chileno-750ml",
@@ -285,7 +789,24 @@
         "estoque": 67,
         "disponivel": true,
         "is_combo": false,
-        "page_content": "Nome: Vinho Pailimo Pinot Noir Tinto Chileno\nPailimo Vinho Pequenas Produções Pinot Noir Tinto Chileno\nO Vinho Pailimo Pinot Noir Tinto Chileno 750ml é uma expressão elegante da uva Pinot Noir, cultivada em terroirs chilenos que destacam frescor e delicadeza. De coloração rubi clara e brilhante, encanta pela sutileza aromática e leveza.\nNo nariz, apresenta aromas de frutas vermelhas frescas, como morango e framboesa, aliados a notas florais e toques delicados de especiarias. Em boca, é leve, equilibrado e macio, com taninos suaves e acidez agradável, tornando-o extremamente versátil.\nHarmoniza muito bem com carnes brancas, aves, massas leves, peixes gordurosos (como salmão) e queijos suaves.\nPreço: R$62.90\nEstoque atual: 67"
+        "page_content": "Nome: Vinho Pailimo Pinot Noir Tinto Chileno\nPailimo Vinho Pequenas Produções Pinot Noir Tinto Chileno\nO Vinho Pailimo Pinot Noir Tinto Chileno 750ml é uma expressão elegante da uva Pinot Noir, cultivada em terroirs chilenos que destacam frescor e delicadeza. De coloração rubi clara e brilhante, encanta pela sutileza aromática e leveza.\nNo nariz, apresenta aromas de frutas vermelhas frescas, como morango e framboesa, aliados a notas florais e toques delicados de especiarias. Em boca, é leve, equilibrado e macio, com taninos suaves e acidez agradável, tornando-o extremamente versátil.\nHarmoniza muito bem com carnes brancas, aves, massas leves, peixes gordurosos (como salmão) e queijos suaves.\nPreço: R$62.90\nEstoque atual: 67",
+        "ficha": {
+            "pais": "Chile",
+            "cor": "tinto",
+            "tipo": "vinho",
+            "uvas": [
+                "Pinot Noir"
+            ],
+            "docura": null,
+            "corpo": "leve",
+            "harmonizacoes": [
+                "aves",
+                "massas",
+                "peixes",
+                "queijos"
+            ]
+        },
+        "ficha_hash": "75ad59f8582a2f4d"
     },
     {
         "source": "https://www.vilavinhos.com.br/vinho-pailimo-red-blend-limited-edition-tinto-chileno-750ml",
@@ -294,7 +815,21 @@
         "estoque": 48,
         "disponivel": true,
         "is_combo": false,
-        "page_content": "Nome: Vinho Pailimo Red Blend Limited Edition Tinto Chileno 750ml\nPailimo Red Blend Limited Edition\nO Vinho Pailimo Red Blend Limited Edition Tinto Chileno 750ml é um rótulo exclusivo e de edição limitada, elaborado a partir de um corte especial de uvas selecionadas no Chile. Com coloração rubi intensa, revela a potência e a elegância característica dos grandes blends chilenos.\nNo nariz, apresenta aromas complexos de frutas vermelhas e negras maduras, como cereja e ameixa, harmonizados com notas sutis de especiarias, baunilha e toques de madeira. Em boca, é encorpado, macio e equilibrado, com taninos redondos e final persistente.\nIdeal para quem busca uma experiência diferenciada, este vinho harmoniza perfeitamente com carnes assadas, massas ao molho encorpado e queijos curados.\nPreço: R$145.95\nEstoque atual: 48"
+        "page_content": "Nome: Vinho Pailimo Red Blend Limited Edition Tinto Chileno 750ml\nPailimo Red Blend Limited Edition\nO Vinho Pailimo Red Blend Limited Edition Tinto Chileno 750ml é um rótulo exclusivo e de edição limitada, elaborado a partir de um corte especial de uvas selecionadas no Chile. Com coloração rubi intensa, revela a potência e a elegância característica dos grandes blends chilenos.\nNo nariz, apresenta aromas complexos de frutas vermelhas e negras maduras, como cereja e ameixa, harmonizados com notas sutis de especiarias, baunilha e toques de madeira. Em boca, é encorpado, macio e equilibrado, com taninos redondos e final persistente.\nIdeal para quem busca uma experiência diferenciada, este vinho harmoniza perfeitamente com carnes assadas, massas ao molho encorpado e queijos curados.\nPreço: R$145.95\nEstoque atual: 48",
+        "ficha": {
+            "pais": "Chile",
+            "cor": "tinto",
+            "tipo": "vinho",
+            "uvas": [],
+            "docura": null,
+            "corpo": "encorpado",
+            "harmonizacoes": [
+                "carnes vermelhas",
+                "massas",
+                "queijos"
+            ]
+        },
+        "ficha_hash": "820cf4feb047567a"
     },
     {
         "source": "https://www.vilavinhos.com.br/vinho-pailimo-reserva-merlot-malbec-tinto-chileno-750ml",
@@ -303,7 +838,24 @@
         "estoque": 57,
         "disponivel": true,
         "is_combo": false,
-        "page_content": "Nome: Vinho Pailimo Reserva Merlot/Malbec Tinto Chileno 750ml\nPailimo Reserva Merlot/Malbec Tinto Chileno\nO Vinho Pailimo Reserva Merlot/Malbec Tinto Chileno 750ml combina duas uvas emblemáticas que se complementam de forma harmoniosa. Da Merlot, entrega suavidade e notas frutadas; da Malbec, intensidade e corpo. O resultado é um vinho equilibrado e elegante.\nDe cor rubi profunda, apresenta aromas de frutas vermelhas maduras, como ameixa e framboesa, aliados a notas sutis de especiarias e toques de carvalho. Em boca, é encorpado, macio e persistente, com taninos bem trabalhados.\nPerfeito para acompanhar carnes grelhadas, massas ao molho encorpado, cordeiro e queijos médios a curados.\nPreço: R$54.95\nEstoque atual: 57"
+        "page_content": "Nome: Vinho Pailimo Reserva Merlot/Malbec Tinto Chileno 750ml\nPailimo Reserva Merlot/Malbec Tinto Chileno\nO Vinho Pailimo Reserva Merlot/Malbec Tinto Chileno 750ml combina duas uvas emblemáticas que se complementam de forma harmoniosa. Da Merlot, entrega suavidade e notas frutadas; da Malbec, intensidade e corpo. O resultado é um vinho equilibrado e elegante.\nDe cor rubi profunda, apresenta aromas de frutas vermelhas maduras, como ameixa e framboesa, aliados a notas sutis de especiarias e toques de carvalho. Em boca, é encorpado, macio e persistente, com taninos bem trabalhados.\nPerfeito para acompanhar carnes grelhadas, massas ao molho encorpado, cordeiro e queijos médios a curados.\nPreço: R$54.95\nEstoque atual: 57",
+        "ficha": {
+            "pais": "Chile",
+            "cor": "tinto",
+            "tipo": "vinho",
+            "uvas": [
+                "Merlot",
+                "Malbec"
+            ],
+            "docura": null,
+            "corpo": "encorpado",
+            "harmonizacoes": [
+                "carnes vermelhas",
+                "massas",
+                "queijos"
+            ]
+        },
+        "ficha_hash": "9914a7c2e2cf4253"
     },
     {
         "source": "https://www.vilavinhos.com.br/vinho-pailimo-reserva-syrah-tinto-chileno-750ml",
@@ -312,7 +864,23 @@
         "estoque": 24,
         "disponivel": true,
         "is_combo": false,
-        "page_content": "Nome: Vinho Pailimo Reserva Syrah Tinto Chileno 750ml\nPailimo Reserva Syrah Tinto Chileno\nO Vinho Pailimo Reserva Syrah Tinto Chileno 750ml é um rótulo encorpado e elegante, elaborado a partir da uva Syrah cultivada em terroirs chilenos selecionados. A classificação Reserva garante maior complexidade e sofisticação, com passagem por barricas que realça seus aromas e sabores.\nDe cor rubi profunda com reflexos violáceos, apresenta aromas intensos de frutas negras maduras, como amora e mirtilo, aliados a notas de especiarias e delicados toques defumados. Em boca, é estruturado, equilibrado e persistente, com taninos firmes e final prolongado.\nHarmoniza perfeitamente com carnes vermelhas assadas, cordeiro, churrasco e queijos curados, sendo uma excelente escolha para ocasiões especiais\nPreço: R$54.95\nEstoque atual: 24"
+        "page_content": "Nome: Vinho Pailimo Reserva Syrah Tinto Chileno 750ml\nPailimo Reserva Syrah Tinto Chileno\nO Vinho Pailimo Reserva Syrah Tinto Chileno 750ml é um rótulo encorpado e elegante, elaborado a partir da uva Syrah cultivada em terroirs chilenos selecionados. A classificação Reserva garante maior complexidade e sofisticação, com passagem por barricas que realça seus aromas e sabores.\nDe cor rubi profunda com reflexos violáceos, apresenta aromas intensos de frutas negras maduras, como amora e mirtilo, aliados a notas de especiarias e delicados toques defumados. Em boca, é estruturado, equilibrado e persistente, com taninos firmes e final prolongado.\nHarmoniza perfeitamente com carnes vermelhas assadas, cordeiro, churrasco e queijos curados, sendo uma excelente escolha para ocasiões especiais\nPreço: R$54.95\nEstoque atual: 24",
+        "ficha": {
+            "pais": "Chile",
+            "cor": "tinto",
+            "tipo": "vinho",
+            "uvas": [
+                "Syrah"
+            ],
+            "docura": null,
+            "corpo": "encorpado",
+            "harmonizacoes": [
+                "carnes vermelhas",
+                "churrasco",
+                "queijos"
+            ]
+        },
+        "ficha_hash": "998d88fb6ae0b789"
     },
     {
         "source": "https://www.vilavinhos.com.br/vinho-pailimo-syrah-tinto-chileno-750ml",
@@ -321,7 +889,23 @@
         "estoque": 30,
         "disponivel": true,
         "is_combo": false,
-        "page_content": "Nome: Vinho Pailimo Syrah Tinto Chileno 750ml\nPailimo Vinho Syrah Tinto Chileno\nO Vinho Pailimo Syrah Tinto Chileno 750ml é um rótulo intenso e elegante, elaborado a partir da uva Syrah, cultivada em terroirs chilenos que realçam sua complexidade aromática. De cor rubi profunda com reflexos violáceos, entrega potência e sofisticação em cada taça.\nNo nariz, apresenta aromas de frutas negras maduras, como amora e mirtilo, combinados a notas de especiarias e sutis nuances defumadas. Em boca, é encorpado, estruturado e equilibrado, com taninos firmes e final prolongado.\nHarmoniza muito bem com carnes vermelhas assadas, churrasco, cordeiro e queijos curados, sendo uma ótima opção para ocasiões especiais.\nPreço: R$41.90\nEstoque atual: 30"
+        "page_content": "Nome: Vinho Pailimo Syrah Tinto Chileno 750ml\nPailimo Vinho Syrah Tinto Chileno\nO Vinho Pailimo Syrah Tinto Chileno 750ml é um rótulo intenso e elegante, elaborado a partir da uva Syrah, cultivada em terroirs chilenos que realçam sua complexidade aromática. De cor rubi profunda com reflexos violáceos, entrega potência e sofisticação em cada taça.\nNo nariz, apresenta aromas de frutas negras maduras, como amora e mirtilo, combinados a notas de especiarias e sutis nuances defumadas. Em boca, é encorpado, estruturado e equilibrado, com taninos firmes e final prolongado.\nHarmoniza muito bem com carnes vermelhas assadas, churrasco, cordeiro e queijos curados, sendo uma ótima opção para ocasiões especiais.\nPreço: R$41.90\nEstoque atual: 30",
+        "ficha": {
+            "pais": "Chile",
+            "cor": "tinto",
+            "tipo": "vinho",
+            "uvas": [
+                "Syrah"
+            ],
+            "docura": null,
+            "corpo": "encorpado",
+            "harmonizacoes": [
+                "carnes vermelhas",
+                "churrasco",
+                "queijos"
+            ]
+        },
+        "ficha_hash": "59d35b340be1a13c"
     },
     {
         "source": "https://www.vilavinhos.com.br/vinho-raza-malbec-tinto-argentino-750ml",
@@ -330,7 +914,24 @@
         "estoque": 22,
         "disponivel": true,
         "is_combo": false,
-        "page_content": "Nome: Vinho Raza Malbec Tinto Argentino 750ml\nRaza Malbec Argentino\nO Vinho Raza Malbec Tinto Argentino 750ml é um rótulo autêntico da Argentina, país reconhecido mundialmente pela excelência na produção da uva Malbec. De cor rubi intensa com reflexos violáceos, traduz potência e caráter em cada taça.\nNo nariz, apresenta aromas de frutas vermelhas maduras, como ameixa e cereja, aliados a notas sutis de especiarias. Em boca, é encorpado, equilibrado e macio, com taninos redondos e final prolongado.\nIdeal para harmonizar com carnes vermelhas, massas ao molho encorpado, pizzas e queijos médios, é uma ótima opção para encontros descontraídos ou ocasiões especiais.\nPreço: R$55.02\nEstoque atual: 22"
+        "page_content": "Nome: Vinho Raza Malbec Tinto Argentino 750ml\nRaza Malbec Argentino\nO Vinho Raza Malbec Tinto Argentino 750ml é um rótulo autêntico da Argentina, país reconhecido mundialmente pela excelência na produção da uva Malbec. De cor rubi intensa com reflexos violáceos, traduz potência e caráter em cada taça.\nNo nariz, apresenta aromas de frutas vermelhas maduras, como ameixa e cereja, aliados a notas sutis de especiarias. Em boca, é encorpado, equilibrado e macio, com taninos redondos e final prolongado.\nIdeal para harmonizar com carnes vermelhas, massas ao molho encorpado, pizzas e queijos médios, é uma ótima opção para encontros descontraídos ou ocasiões especiais.\nPreço: R$55.02\nEstoque atual: 22",
+        "ficha": {
+            "pais": "Argentina",
+            "cor": "tinto",
+            "tipo": "vinho",
+            "uvas": [
+                "Malbec"
+            ],
+            "docura": null,
+            "corpo": "encorpado",
+            "harmonizacoes": [
+                "carnes vermelhas",
+                "massas",
+                "pizzas",
+                "queijos"
+            ]
+        },
+        "ficha_hash": "921451770e6bc071"
     },
     {
         "source": "https://www.vilavinhos.com.br/vinho-raza-pinot-grigio-branco-argentino-750ml",
@@ -339,6 +940,23 @@
         "estoque": 49,
         "disponivel": true,
         "is_combo": false,
-        "page_content": "Nome: Vinho Raza Pinot Grigio Branco Argentino 750ml\nRaza Pinot Grigio Branco Argentino\nO Vinho Raza Pinot Grigio Branco Argentino 750ml expressa frescor e vivacidade, trazendo a elegância da uva Pinot Grigio cultivada em terroirs argentinos. De coloração amarelo-palha com reflexos esverdeados, é um vinho jovem e equilibrado.\nNo nariz, apresenta aromas cítricos e florais, aliados a toques sutis de frutas tropicais. Em boca, é leve, refrescante e com acidez equilibrada, oferecendo final agradável e persistente.\nIdeal para acompanhar peixes grelhados, frutos do mar, saladas e queijos leves, sendo perfeito para dias mais quentes e momentos descontraídos.\nPreço: R$55.02\nEstoque atual: 49"
+        "page_content": "Nome: Vinho Raza Pinot Grigio Branco Argentino 750ml\nRaza Pinot Grigio Branco Argentino\nO Vinho Raza Pinot Grigio Branco Argentino 750ml expressa frescor e vivacidade, trazendo a elegância da uva Pinot Grigio cultivada em terroirs argentinos. De coloração amarelo-palha com reflexos esverdeados, é um vinho jovem e equilibrado.\nNo nariz, apresenta aromas cítricos e florais, aliados a toques sutis de frutas tropicais. Em boca, é leve, refrescante e com acidez equilibrada, oferecendo final agradável e persistente.\nIdeal para acompanhar peixes grelhados, frutos do mar, saladas e queijos leves, sendo perfeito para dias mais quentes e momentos descontraídos.\nPreço: R$55.02\nEstoque atual: 49",
+        "ficha": {
+            "pais": "Argentina",
+            "cor": "branco",
+            "tipo": "vinho",
+            "uvas": [
+                "Pinot Grigio"
+            ],
+            "docura": null,
+            "corpo": "leve",
+            "harmonizacoes": [
+                "peixes",
+                "frutos do mar",
+                "saladas",
+                "queijos"
+            ]
+        },
+        "ficha_hash": "1144dd6805d3b1e7"
     }
 ]
