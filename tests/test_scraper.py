@@ -12,6 +12,7 @@ from unittest import mock
 import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scraper"))
+import fichas  # noqa: E402
 import scrape_catalog as sc  # noqa: E402
 
 URL = f"{sc.SITE}/vinho-teste-750ml"
@@ -122,6 +123,53 @@ class Trava(unittest.TestCase):
                     self.assertEqual(sc.main(["--saida", str(saida)]), 1)
                 self.assertEqual(saida.read_bytes(), antes)
             self.assertEqual(list(Path(pasta).iterdir()), [saida])
+
+
+FICHA = {"pais": "França", "cor": "tinto", "tipo": "vinho", "uvas": ["Syrah"], "docura": None, "corpo": None,
+         "harmonizacoes": ["massas"]}
+
+
+class Fichas(unittest.TestCase):
+    def produto(self, descricao="Um Syrah leve.", preco="51.70"):
+        return sc.extrair_produto(pagina(descricao=descricao, preco=preco), URL)[0]
+
+    def completar(self, produto, anteriores, chave="chave", **gerar):
+        with mock.patch.object(fichas, "gerar", **gerar) as falso, contextlib.redirect_stdout(io.StringIO()) as saida:
+            fichas.completar([produto], anteriores, chave)
+        return falso.call_count, saida.getvalue()
+
+    def test_so_chama_a_ia_quando_o_texto_muda(self):
+        antigo = self.produto()
+        self.assertEqual(self.completar(antigo, [], return_value=FICHA)[0], 1)
+        novo = self.produto(preco="99.00")
+        self.assertEqual(self.completar(novo, [antigo], return_value=None)[0], 0)
+        self.assertEqual(novo["ficha"], FICHA)
+        self.assertEqual(self.completar(self.produto("Outro texto."), [antigo], return_value=FICHA)[0], 1)
+
+    def test_falha_da_openai_mantem_a_ficha_antiga_e_tenta_de_novo_depois(self):
+        antigo = self.produto()
+        self.completar(antigo, [], return_value=FICHA)
+        mudou = self.produto("Outro texto.")
+        _, saida = self.completar(mudou, [antigo], side_effect=requests.Timeout())
+        self.assertEqual(mudou["ficha"], FICHA)
+        self.assertIn("fica para a próxima coleta", saida)
+        self.assertEqual(self.completar(self.produto("Outro texto."), [mudou], return_value=FICHA)[0], 1)
+
+    def test_sem_chave_nao_chama_a_ia(self):
+        novo = self.produto()
+        chamadas, saida = self.completar(novo, [], chave="", return_value=FICHA)
+        self.assertEqual((chamadas, novo["ficha"]), (0, None))
+        self.assertIn("AVISO", saida)
+
+    def test_conferir_descarta_o_que_nao_esta_no_texto(self):
+        bruta = {**FICHA, "uvas": ["Syrah", "Malbec"], "cor": "roxo", "harmonizacoes": ["massas", "gelo"]}
+        limpa = fichas.conferir(bruta, "Um syrah leve")
+        self.assertEqual((limpa["uvas"], limpa["cor"], limpa["harmonizacoes"]), (["Syrah"], None, ["massas"]))
+
+    def test_avisa_quando_a_ficha_contradiz_o_nome(self):
+        avisos = fichas.divergencias({"nome": "Vinho Rosé Malbec Argentino", "ficha": FICHA})
+        self.assertEqual(len(avisos), 2)
+        self.assertEqual(fichas.divergencias({"nome": "Vinho Tinto Francês", "ficha": FICHA}), [])
 
 
 if __name__ == "__main__":
